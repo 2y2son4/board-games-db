@@ -454,7 +454,7 @@
         2,
         5
       ],
-      "time": 50,
+      "time": 60,
       "complexity": 1.25,
       "rate": 6.7,
       "image": "jumble-jam",
@@ -554,7 +554,7 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 368017,
-      "size": "s"
+      "size": "m"
     },
     {
       "name": "Point City: Kickstarter promo",
@@ -1042,7 +1042,7 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 180956,
-      "size": "xs"
+      "size": "s"
     },
     {
       "name": "One night ultimate alien",
@@ -1073,7 +1073,7 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 204431,
-      "size": "xs"
+      "size": "s"
     },
     {
       "name": "Bears Vs. Babies",
@@ -1218,7 +1218,7 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 407286,
-      "size": "s"
+      "size": "m"
     },
     {
       "name": "Mascarade",
@@ -2102,7 +2102,7 @@
       "isPlayed": true,
       "age": 17,
       "bggReference": 233994,
-      "size": "m"
+      "size": "l"
     },
     {
       "name": "Fit to print",
@@ -3361,7 +3361,7 @@
       "complexity": 1,
       "rate": 5.4,
       "image": "el-jurado-1",
-      "isPlayed": false,
+      "isPlayed": true,
       "age": 15,
       "bggReference": 298740,
       "size": "xs"
@@ -4253,7 +4253,7 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 240225,
-      "size": "s"
+      "size": "m"
     },
     {
       "name": "Diáspora zero",
@@ -6869,7 +6869,7 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 244584,
-      "size": "s"
+      "size": "m"
     },
     {
       "name": "Alice ha Desaparecido",
@@ -6880,7 +6880,8 @@
       ],
       "language": "es",
       "players": [
-        1
+        3,
+        5
       ],
       "time": 240,
       "complexity": 1.96,
@@ -6927,7 +6928,7 @@
       ],
       "language": "es",
       "players": [
-        1
+        6, 7
       ],
       "time": 240,
       "complexity": 0,
@@ -8136,7 +8137,7 @@
         2,
         6
       ],
-      "time": 50,
+      "time": 60,
       "complexity": 1.44,
       "rate": 6.2,
       "image": "rising-for-the-throne",
@@ -8172,7 +8173,7 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 286827,
-      "size": "m"
+      "size": "s"
     },
     {
       "name": "Decktective: la mirada del fantasma",
@@ -8201,7 +8202,7 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 298701,
-      "size": "m"
+      "size": "s"
     },
     {
       "name": "Photograph",
@@ -8492,7 +8493,7 @@
         1,
         6
       ],
-      "time": 70,
+      "time": 90,
       "complexity": 1.21,
       "rate": 7,
       "image": "back-stories-hielo",
@@ -8519,7 +8520,7 @@
       "players": [
         1
       ],
-      "time": 50,
+      "time": 60,
       "complexity": 2.14,
       "rate": 8.2,
       "image": "batallas-napoleonicas",
@@ -8888,7 +8889,7 @@
       ],
       "time": 180,
       "complexity": 3.59,
-      "rate": 8.1,
+      "rate": 7.1,
       "image": "terraria",
       "isPlayed": false,
       "age": 0,
@@ -8940,7 +8941,7 @@
       "complexity": 1.7,
       "rate": 5.9,
       "image": "max-cahill",
-      "isPlayed": false,
+      "isPlayed": true,
       "age": 14,
       "bggReference": 8480275,
       "size": "s"
@@ -9238,7 +9239,7 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 376223,
-      "size": "s"
+      "size": "m"
     },
     {
       "name": "Fairy Ring",
@@ -9371,6 +9372,87 @@
       "age": 10,
       "bggReference": 422120,
       "size": "s"
+    },
+    {
+      "name": "Investigación Express",
+      "editor": "GenX Games",
+      "year": 2023,
+      "types": [
+        "Card Game",
+        "Cooperative Game",
+        "Deduction",
+        "Humor",
+        "Memory",
+        "Murder / Mystery",
+        "Party Game",
+        "Roles with Asymmetric Information"
+      ],
+      "language": "es",
+      "players": [
+        2,
+        6
+      ],
+      "time": 45,
+      "complexity": 1.5,
+      "rate": 6.6,
+      "image": "investigation-express",
+      "isPlayed": false,
+      "age": 10,
+      "bggReference": 380051,
+      "size": "s"
+    },
+    {
+      "name": "Backstories: Bodas de Esmeralda",
+      "editor": "Tranjis",
+      "year": 2024,
+      "types": [
+        "Adventure",
+        "Card Game",
+        "Cooperative Game",
+        "Exploration",
+        "Move Through Deck",
+        "Narrative Choice / Paragraph",
+        "Puzzle",
+        "Storytelling"
+      ],
+      "language": "es",
+      "players": [
+        1,
+        6
+      ],
+      "time": 60,
+      "complexity": 1,
+      "rate": 7.4,
+      "image": "backstories-bodas-de-esmeralda",
+      "isPlayed": false,
+      "age": 12,
+      "bggReference": 425610,
+      "size": "s"
+    },
+    {
+      "name": "Mamá Mono Mango",
+      "editor": "Gigamic",
+      "year": 2023,
+      "types": [
+        "Humor",
+        "Mature / Adult",
+        "Party Game",
+        "Voting",
+        "Word Game"
+      ],
+      "language": "es",
+      "players": [
+        2,
+        8
+      ],
+      "time": 30,
+      "complexity": 1,
+      "rate": 6.5,
+      "image": "mama-mono-mango",
+      "isPlayed": false,
+      "age": 16,
+      "bggReference": 402747,
+      "size": "m"
     }
   ]
 }
