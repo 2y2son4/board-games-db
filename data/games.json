@@ -31,7 +31,7 @@
       "year": 2020,
       "types": [
         "Hand Management",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Player Judge",
         "Simultaneous Action Selection"
@@ -83,10 +83,10 @@
       "year": 2016,
       "types": [
         "Card Game",
-        "Comic Book / Strip",
+        "Comic Book",
         "Hand Management",
         "Humor",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Player Judge",
         "Simultaneous Action Selection"
@@ -135,10 +135,10 @@
       "year": 2016,
       "types": [
         "Card Game",
-        "Comic Book / Strip",
+        "Comic Book",
         "Hand Management",
         "Humor",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Simultaneous Action Selection"
       ],
@@ -164,7 +164,7 @@
       "types": [
         "Card Game",
         "Modular Board",
-        "Movies / TV / Radio theme",
+        "Movies",
         "Science Fiction"
       ],
       "language": "en",
@@ -436,7 +436,7 @@
         "Political",
         "Race",
         "Science Fiction",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Sudden Death Ending",
         "Tags",
         "Variable Set-up"
@@ -461,7 +461,7 @@
       "editor": "Txarli Factory",
       "year": 2020,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Deck, Bag, and Pool Building",
         "Pick-up and Deliver"
@@ -509,7 +509,7 @@
       "editor": "Last level",
       "year": 2019,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Economic",
         "Farming",
         "Territory Building",
@@ -632,7 +632,7 @@
         "Card Game",
         "Hand Management",
         "Humor",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Set Collection",
         "Take That"
@@ -688,7 +688,7 @@
         "Card Game",
         "Hand Management",
         "Humor",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Set Collection",
         "Take That",
@@ -770,7 +770,7 @@
       "types": [
         "Animals",
         "Card Game",
-        "Comic Book / Strip",
+        "Comic Book",
         "Hand Management",
         "Hot Potato",
         "Humor",
@@ -801,7 +801,7 @@
       "types": [
         "Animals",
         "Card Game",
-        "Comic Book / Strip",
+        "Comic Book",
         "Expansion for Base-game",
         "Hand Management",
         "Humor",
@@ -1132,7 +1132,7 @@
         "Action Points",
         "Animals",
         "Card Game",
-        "Comic Book / Strip",
+        "Comic Book",
         "Hand Management",
         "Humor",
         "Player Elimination",
@@ -1315,7 +1315,7 @@
         "Open Drafting",
         "Party Game",
         "Push Your Luck",
-        "Spies / Secret Agents",
+        "Spies", "Secret agents",
         "Tags",
         "Take That",
         "Team-Based Game"
@@ -1373,7 +1373,7 @@
         "Card Game",
         "Hand Management",
         "Humor",
-        "Movies / TV / Radio theme"
+        "TV"
       ],
       "language": "es",
       "players": [
@@ -1476,7 +1476,7 @@
         "Cooperative Game",
         "Deduction",
         "Memory",
-        "Spies / Secret Agents",
+        "Spies", "Secret agents",
         "Word Game"
       ],
       "language": "es",
@@ -1551,10 +1551,10 @@
       "editor": "Kids table BG",
       "year": 2022,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Fantasy",
         "Puzzle",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Territory Building",
         "Tile Placement"
       ],
@@ -1578,7 +1578,7 @@
       "editor": "Ninja Division",
       "year": 2018,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Card Game",
         "Network and Route Building",
         "Pattern Recognition",
@@ -1657,7 +1657,7 @@
       "editor": "GDM Games",
       "year": 2019,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Take That",
         "Trains"
       ],
@@ -1681,10 +1681,10 @@
       "editor": "EDGE",
       "year": 2016,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Card Game",
         "Economic",
-        "Industry / Manufacturing",
+        "Industry", "Manufacturing",
         "Market"
       ],
       "language": "es",
@@ -1908,7 +1908,7 @@
         "Card Game",
         "Hand Management",
         "Humor",
-        "Movies / TV / Radio theme",
+        "TV",
         "Open Drafting"
       ],
       "language": "es",
@@ -1931,7 +1931,7 @@
       "editor": "AMIGO",
       "year": 2018,
       "types": [
-        "Action / Dexterity"
+        "Action", "Dexterity"
       ],
       "language": "de",
       "players": [
@@ -1953,7 +1953,7 @@
       "editor": "AMIGO",
       "year": 2014,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Children's Game",
         "Pattern Building",
         "Real-time"
@@ -2003,7 +2003,7 @@
       "types": [
         "Adventure",
         "Animals",
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Bluffing",
         "Dice Rolling",
         "Grid Movement",
@@ -2066,7 +2066,6 @@
         "Die Icon Resolution",
         "Fighting",
         "King of the Hill",
-        "Movies / TV / Radio theme",
         "Open Drafting",
         "Player Elimination",
         "Push Your Luck",
@@ -2207,7 +2206,7 @@
         "Real-time",
         "Real-Time",
         "Set Collection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Square Grid",
         "Tile Placement",
         "Variable Set-up"
@@ -2242,7 +2241,7 @@
         "Real-time",
         "Real-Time",
         "Set Collection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Square Grid",
         "Tile Placement",
         "Variable Set-up"
@@ -2371,7 +2370,7 @@
       "types": [
         "Card Game",
         "Hand Management",
-        "Movies / TV / Radio theme",
+        "TV",
         "Open Drafting",
         "Set Collection",
         "Voting",
@@ -2398,7 +2397,7 @@
       "year": 2016,
       "types": [
         "Card Game",
-        "Comic Book / Strip",
+        "Comic Book",
         "Educational",
         "Hand Management",
         "Humor",
@@ -2455,7 +2454,7 @@
         "Cooperative Game",
         "Hand Management",
         "Number",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "x",
       "players": [
@@ -2551,7 +2550,7 @@
       "editor": "Lui-même",
       "year": 2011,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Auction: Turn Order Until Pass",
         "Bids As Wagers",
         "Bluffing",
@@ -2606,10 +2605,10 @@
       "editor": "20th Century Fox",
       "year": 1997,
       "types": [
-        "Movies / TV / Radio theme",
+        "TV",
         "Murder / Mystery",
         "Science Fiction",
-        "Spies / Secret Agents",
+        "Spies", "Secret agents",
         "Trivia"
       ],
       "language": "es",
@@ -2905,7 +2904,7 @@
         "Player Elimination",
         "Political",
         "Print & Play",
-        "Spies / Secret Agents",
+        "Spies", "Secret agents",
         "Team-Based Game",
         "Traitor Game",
         "Voting"
@@ -2931,9 +2930,9 @@
       "year": 2021,
       "types": [
         "Cooperative Game",
-        "Mature / Adult",
+        "Mature",
         "Murder / Mystery",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -2955,7 +2954,7 @@
       "editor": "Dolphin halt Games",
       "year": 2018,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Card Game",
         "Children's Game",
         "Interrupts",
@@ -3065,7 +3064,7 @@
         "Layering",
         "Print & Play",
         "Set Collection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Tile Placement"
       ],
       "language": "x",
@@ -3162,7 +3161,7 @@
       "editor": "DSS Games",
       "year": 2021,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Card Game",
         "Pattern Recognition",
         "Real-Time"
@@ -3241,7 +3240,7 @@
       "editor": "APE Games",
       "year": 2018,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Environmental",
         "Farming",
         "Hand Management",
@@ -3305,7 +3304,7 @@
         "Novel-based",
         "Open Drafting",
         "Set Collection",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -3328,7 +3327,7 @@
       "types": [
         "Betting and Bluffing",
         "Bluffing",
-        "Movies / TV / Radio theme",
+        "Movies",
         "Party Game",
         "Team-Based Game",
         "Trivia"
@@ -3380,7 +3379,7 @@
       "types": [
         "Betting and Bluffing",
         "Card Game",
-        "Mature / Adult",
+        "Mature",
         "Party Game"
       ],
       "language": "en",
@@ -3433,7 +3432,7 @@
       "year": 2021,
       "types": [
         "Action Drafting",
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Expansion for Base-game",
         "Open Drafting",
         "Tile Placement"
@@ -3484,7 +3483,7 @@
         "Cooperative Game",
         "Deduction",
         "Murder / Mystery",
-        "Scenario / Mission / Campaign Game",
+        "Scenario", "Mission", "Campaign Game",
         "Storytelling",
         "Voting"
       ],
@@ -3513,7 +3512,7 @@
         "Cooperative Game",
         "Deduction",
         "Puzzle",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -3567,7 +3566,7 @@
         "Network and Route Building",
         "Open Drafting",
         "Point to Point Movement",
-        "Spies / Secret Agents"
+        "Spies", "Secret agents"
       ],
       "language": "es",
       "players": [
@@ -3682,7 +3681,7 @@
         "Network and Route Building",
         "Paper-and-Pencil",
         "Simultaneous Action Selection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Trains"
       ],
       "language": "es",
@@ -3765,7 +3764,7 @@
         "Deduction",
         "Expansion for Base-game",
         "Murder / Mystery",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Storytelling"
       ],
       "language": "es",
@@ -3864,7 +3863,7 @@
       "editor": "Czech Games Edition",
       "year": 2018,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Drawing",
         "Humor",
         "Paper-and-Pencil",
@@ -3979,7 +3978,7 @@
         "Party Game",
         "Roles with Asymmetric Information",
         "Simultaneous Action Selection",
-        "Spies / Secret Agents",
+        "Spies", "Secret agents",
         "Team-Based Game",
         "Traitor Game",
         "Variable Player Powers",
@@ -4083,7 +4082,7 @@
         "Open Drafting",
         "Puzzle",
         "Set Collection",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -4140,7 +4139,7 @@
         "Network and Route Building",
         "Paper-and-Pencil",
         "Simultaneous Action Selection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Trains"
       ],
       "language": "es",
@@ -4239,10 +4238,10 @@
       "editor": "Pandasaurus",
       "year": 2020,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Action Points",
         "Animals",
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Chaining",
         "Enclosure",
         "Flicking",
@@ -4301,7 +4300,7 @@
       "editor": "Mebo",
       "year": 2020,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Deduction",
         "Hidden Victory Points",
         "Memory",
@@ -4436,7 +4435,7 @@
         "Deduction",
         "Puzzle",
         "Science Fiction",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -4482,7 +4481,7 @@
       "editor": "Maldito Games",
       "year": 2021,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Betting and Bluffing",
         "Card Game",
         "Set Collection"
@@ -4540,8 +4539,8 @@
         "Murder / Mystery",
         "Puzzle",
         "Real-time",
-        "Scenario / Mission / Campaign Game",
-        "Solo / Solitaire Game"
+        "Scenario", "Mission", "Campaign Game",
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -4591,7 +4590,7 @@
       "types": [
         "Abstract Strategy",
         "Action Retrieval",
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Connections",
         "Contracts",
@@ -4627,7 +4626,7 @@
         "Deck, Bag, and Pool Building",
         "Educational",
         "Simulation",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -4652,8 +4651,8 @@
         "Deduction",
         "Math",
         "Paper-and-Pencil",
-        "Solo / Solitaire Game",
-        "Spies / Secret Agents"
+        "Solitaire",
+        "Spies", "Secret agents"
       ],
       "language": "en",
       "players": [
@@ -4676,8 +4675,8 @@
       "year": 2022,
       "types": [
         "Abstract Strategy",
-        "Area Majority / Influence",
-        "Auction / Bidding",
+        "Area Majority", "Influence",
+        "Action", "Bidding",
         "Card Game",
         "End Game Bonuses",
         "Expansion for Base-game",
@@ -4736,7 +4735,7 @@
         "Action Points",
         "Pattern Building",
         "Puzzle",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -4812,7 +4811,7 @@
         "Deduction",
         "Expansion for Base-game",
         "Murder / Mystery",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Storytelling"
       ],
       "language": "es",
@@ -5153,10 +5152,10 @@
         "Push Your Luck",
         "Re-rolling and Locking",
         "Simultaneous Action Selection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Square Grid",
         "Take That",
-        "Tech Trees / Tech Tracks"
+        "Tech Trees"
       ],
       "language": "es",
       "players": [
@@ -5182,7 +5181,7 @@
         "Card Game",
         "Collectible Components",
         "Deduction",
-        "Movies / TV / Radio theme"
+        "TV"
       ],
       "language": "en",
       "players": [
@@ -5286,7 +5285,7 @@
         "Hand Management",
         "Open Drafting",
         "Set Collection",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -5308,7 +5307,7 @@
       "editor": "Mebo",
       "year": 2019,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Children's Game",
         "Stacking and Balancing"
       ],
@@ -5335,9 +5334,9 @@
         "Cooperative Game",
         "Deduction",
         "Murder / Mystery",
-        "Narrative Choice / Paragraph",
-        "Scenario / Mission / Campaign Game",
-        "Solo / Solitaire Game",
+        "Narrative Choice", "Paragraph",
+        "Scenario", "Mission", "Campaign Game",
+        "Solitaire",
         "Storytelling",
         "Variable Player Powers"
       ],
@@ -5468,7 +5467,7 @@
       "editor": "Blue orange",
       "year": 2018,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Children's Game",
         "Pattern Recognition"
       ],
@@ -5523,7 +5522,7 @@
         "Melding and Splaying",
         "Pattern Building",
         "Print & Play",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Tile Placement"
       ],
       "language": "es",
@@ -5852,7 +5851,7 @@
       "year": 2022,
       "types": [
         "Abstract Strategy",
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Modular Board",
         "Pattern Building",
@@ -5905,8 +5904,8 @@
       "year": 2024,
       "types": [
         "Animals",
-        "Area Majority / Influence",
-        "Auction / Bidding",
+        "Area Majority", "Influence",
+        "Action", "Bidding",
         "Contracts",
         "End Game Bonuses",
         "Fantasy",
@@ -5916,7 +5915,7 @@
         "Pattern Building",
         "Puzzle",
         "Set Collection",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Square Grid",
         "Territory Building",
         "Variable Set-up"
@@ -5945,7 +5944,7 @@
         "Cooperative Game",
         "Deduction",
         "Murder / Mystery",
-        "Narrative Choice / Paragraph",
+        "Narrative Choice", "Paragraph",
         "Storytelling"
       ],
       "language": "es",
@@ -5970,7 +5969,7 @@
       "types": [
         "Dice",
         "Dice Rolling",
-        "Industry / Manufacturing",
+        "Industry", "Manufacturing",
         "Paper-and-Pencil"
       ],
       "language": "es",
@@ -6121,7 +6120,7 @@
         "Paper-and-Pencil",
         "Puzzle",
         "Rondel",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Space Exploration",
         "Turn Order: Time Track"
       ],
@@ -6156,7 +6155,7 @@
         "Modular Board",
         "Pattern Movement",
         "Puzzle",
-        "Scenario / Mission / Campaign Game",
+        "Scenario", "Mission", "Campaign Game",
         "Square Grid",
         "Variable Set-up"
       ],
@@ -6214,7 +6213,7 @@
         "Horror",
         "Pick-up and Deliver",
         "Push Your Luck",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Variable Player Powers",
         "Variable Set-up"
       ],
@@ -6239,7 +6238,7 @@
       "types": [
         "Expansion for Base-game",
         "Horror",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -6262,7 +6261,7 @@
       "types": [
         "Expansion for Base-game",
         "Horror",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -6285,7 +6284,7 @@
       "types": [
         "Expansion for Base-game",
         "Horror",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -6308,7 +6307,7 @@
       "types": [
         "Expansion for Base-game",
         "Horror",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -6355,7 +6354,7 @@
       "editor": "DMZ Games",
       "year": 2022,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Closed Economy Auction",
         "Communication Limits",
         "Deduction",
@@ -6408,7 +6407,7 @@
       "year": 2023,
       "types": [
         "Abstract Strategy",
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Tile Placement"
       ],
       "language": "es",
@@ -6431,7 +6430,7 @@
       "editor": "Jumping turtle Games",
       "year": 2018,
       "types": [
-        "Action / Dexterity"
+        "Action", "Dexterity"
       ],
       "language": "en",
       "players": [
@@ -6503,7 +6502,7 @@
       "year": 2015,
       "types": [
         "Abstract Strategy",
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Educational",
         "Medieval",
         "Pattern Building",
@@ -6530,12 +6529,12 @@
       "editor": "Scorpion Masqué",
       "year": 2023,
       "types": [
-        "Aviation / Flight",
+        "Aviation ",
         "Communication Limits",
         "Cooperative Game",
         "Dice",
         "Dice Rolling",
-        "Scenario / Mission / Campaign Game",
+        "Scenario", "Mission", "Campaign Game",
         "Turn Order: Progressive",
         "Variable Player Powers",
         "Variable Set-up",
@@ -6563,7 +6562,7 @@
         "Hand Management",
         "Pattern Building",
         "Puzzle",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Square Grid",
         "Tile Placement"
       ],
@@ -6587,7 +6586,7 @@
       "editor": "Oink Games",
       "year": 2017,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Economic",
         "Hot Potato",
@@ -6646,7 +6645,7 @@
       "editor": "Oink Games",
       "year": 2019,
       "types": [
-        "Auction / Bidding"
+        "Action", "Bidding"
       ],
       "language": "en",
       "players": [
@@ -6749,7 +6748,7 @@
         "Hand Management",
         "Melding and Splaying",
         "Set Collection",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "en",
       "players": [
@@ -6916,7 +6915,7 @@
         "Push Your Luck",
         "Science Fiction",
         "Simultaneous Action Selection",
-        "Spies / Secret Agents"
+        "Spies", "Secret agents"
       ],
       "language": "es",
       "players": [
@@ -7094,7 +7093,7 @@
       "editor": "Devir",
       "year": 2023,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Auction: Sealed Bid",
         "Constrained Bidding",
         "End Game Bonuses",
@@ -7290,9 +7289,9 @@
       "year": 2022,
       "types": [
         "Action Points",
-        "Aviation / Flight",
+        "Aviation ",
         "Connections",
-        "Industry / Manufacturing",
+        "Industry", "Manufacturing",
         "Network and Route Building",
         "Pick-up and Deliver",
         "Transportation"
@@ -7317,7 +7316,7 @@
       "editor": "EDGE",
       "year": 2018,
       "types": [
-        "Aviation / Flight",
+        "Aviation ",
         "Grid Movement",
         "Science Fiction",
         "Set Collection",
@@ -7369,7 +7368,7 @@
       "editor": "Oink Games",
       "year": 2023,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Layering",
         "Player Elimination",
         "Single Loser Game",
@@ -7398,8 +7397,8 @@
         "Adventure",
         "Card Game",
         "Exploration",
-        "Narrative Choice / Paragraph",
-        "Solo / Solitaire Game",
+        "Narrative Choice", "Paragraph",
+        "Solitaire",
         "Storytelling",
         "Track Movement",
         "Variable Player Powers"
@@ -7480,7 +7479,7 @@
         "Deduction",
         "Horror",
         "Puzzle",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -7505,7 +7504,7 @@
         "Deduction",
         "Murder / Mystery",
         "Puzzle",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Targeted Clues"
       ],
       "language": "es",
@@ -7578,7 +7577,7 @@
       "editor": "Drei Magier Spiele",
       "year": 2011,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Card Game",
         "Hand Management"
       ],
@@ -7636,9 +7635,9 @@
         "Hand Management",
         "Open Drafting",
         "Push Your Luck",
-        "Scenario / Mission / Campaign Game",
-        "Solo / Solitaire Game",
-        "Spies / Secret Agents",
+        "Scenario", "Mission", "Campaign Game",
+        "Solitaire",
+        "Spies", "Secret agents",
         "Wargame"
       ],
       "language": "es",
@@ -7663,7 +7662,7 @@
         "Deduction",
         "Murder / Mystery",
         "Novel-based",
-        "Scenario / Mission / Campaign Game",
+        "Scenario", "Mission", "Campaign Game",
         "Semi-Cooperative Game",
         "Storytelling",
         "Voting"
@@ -7688,7 +7687,7 @@
       "editor": "Popcorn games",
       "year": 2019,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Hand Management"
       ],
@@ -7759,7 +7758,7 @@
       "types": [
         "Card Game",
         "Humor",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Player Judge",
         "Simultaneous Action Selection"
@@ -7889,7 +7888,7 @@
       "editor": "Drei Magier Spiele",
       "year": 2016,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Animals",
         "Card Game",
         "Children's Game",
@@ -7973,7 +7972,7 @@
         "Card Game",
         "Cooperative Game",
         "Network and Route Building",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Tile Placement"
       ],
       "language": "x",
@@ -8023,12 +8022,12 @@
       "editor": "Scorpion Masqué",
       "year": 2024,
       "types": [
-        "Aviation / Flight",
+        "Aviation ",
         "Communication Limits",
         "Cooperative Game",
         "Dice Rolling",
         "Expansion for Base-game",
-        "Scenario / Mission / Campaign Game",
+        "Scenario", "Mission", "Campaign Game",
         "Worker Placement with Dice Workers"
       ],
       "language": "en",
@@ -8050,7 +8049,7 @@
       "editor": "Greater Than Games",
       "year": 2024,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Card Play Conflict Resolution",
         "Deck Construction",
@@ -8079,7 +8078,7 @@
       "editor": "Greater than games",
       "year": 2024,
       "types": [
-        "Area Majority / Influence",
+        "Area Majority", "Influence",
         "Card Game",
         "Card Play Conflict Resolution",
         "Deck Construction",
@@ -8305,7 +8304,7 @@
       "year": 2023,
       "types": [
         "Science Fiction",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -8329,7 +8328,7 @@
         "Communication Limits",
         "Cooperative Game",
         "Deduction",
-        "Movies / TV / Radio theme",
+        "Movies",
         "Murder / Mystery",
         "Variable Player Powers"
       ],
@@ -8407,7 +8406,7 @@
       "types": [
         "Animals",
         "Horror",
-        "Movies / TV / Radio theme",
+        "Movies",
         "Set Collection"
       ],
       "language": "es",
@@ -8580,7 +8579,7 @@
         "Open Drafting",
         "Push Your Luck",
         "Race",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Variable Set-up"
       ],
       "language": "es",
@@ -8603,7 +8602,7 @@
       "editor": "EDGE",
       "year": 2007,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Game System",
         "Medieval",
         "Political",
@@ -8754,7 +8753,7 @@
       "types": [
         "Deduction",
         "Puzzle",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "es",
       "players": [
@@ -8834,7 +8833,7 @@
         "Cooperative Game",
         "Exploration",
         "Move Through Deck",
-        "Narrative Choice / Paragraph",
+        "Narrative Choice", "Paragraph",
         "Puzzle",
         "Storytelling"
       ],
@@ -8858,13 +8857,13 @@
       "editor": "Draco Ideas",
       "year": 2023,
       "types": [
-        "Action / Event",
+        "Action", "Event",
         "Book",
         "Dice Rolling",
         "Hexagon Grid",
         "Napoleonic",
         "Re-rolling and Locking",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Wargame"
       ],
       "language": "es",
@@ -8944,7 +8943,7 @@
       "editor": "Zacatrús",
       "year": 2025,
       "types": [
-        "Narrative Choice / Paragraph"
+        "Narrative Choice", "Paragraph"
       ],
       "language": "es",
       "players": [
@@ -8993,7 +8992,7 @@
       "editor": "SD Games",
       "year": 2021,
       "types": [
-        "Action / Dexterity",
+        "Action", "Dexterity",
         "Animals",
         "Dice Rolling",
         "Fantasy",
@@ -9077,7 +9076,7 @@
       "editor": "Tranjis",
       "year": 2017,
       "types": [
-        "Auction / Bidding",
+        "Action", "Bidding",
         "Bluffing",
         "Card Game",
         "Deduction",
@@ -9109,7 +9108,7 @@
         "American West",
         "Betting and Bluffing",
         "Bluffing",
-        "Comic Book / Strip",
+        "Comic Book",
         "Deduction"
       ],
       "language": "es",
@@ -9323,7 +9322,7 @@
         "Deduction",
         "Murder / Mystery",
         "Party Game",
-        "Solo / Solitaire Game"
+        "Solitaire"
       ],
       "language": "en",
       "players": [
@@ -9469,7 +9468,7 @@
       "types": [
         "Card Game",
         "Cooperative Game",
-        "Movies / TV / Radio theme",
+        "Radio theme",
         "Open Drafting",
         "Party Game",
         "Real-time",
@@ -9524,7 +9523,7 @@
         "Chaining",
         "Network and Route Building",
         "Print & Play",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Sports"
       ],
       "language": "es",
@@ -9547,7 +9546,7 @@
       "year": 2022,
       "types": [
         "Card Game",
-        "Movies / TV / Radio theme",
+        "Movies",
         "Open Drafting",
         "Set Collection",
         "Simultaneous Action Selection"
@@ -9597,7 +9596,7 @@
       "editor": "Salt & Pepper Games",
       "year": 2023,
       "types": [
-        "Action / Event",
+        "Action", "Event",
         "Bluffing",
         "Campaign / Battle Card Driven",
         "Deduction",
@@ -9654,11 +9653,11 @@
         "Cooperative Game",
         "Deduction",
         "Murder / Mystery",
-        "Narrative Choice / Paragraph",
+        "Narrative Choice", "Paragraph",
         "Point to Point Movement",
-        "Scenario / Mission / Campaign Game",
-        "Solo / Solitaire Game",
-        "Spies / Secret Agents",
+        "Scenario","Mission","Campaign Game",
+        "Solitaire",
+        "Spies", "Secret agents",
         "Storytelling",
         "Travel"
       ],
@@ -9686,7 +9685,7 @@
         "Pattern Building",
         "Print & Play",
         "Push Your Luck",
-        "Solo / Solitaire Game",
+        "Solitaire",
         "Take That",
         "Travel"
       ],
@@ -9741,7 +9740,7 @@
         "Murder / Mystery",
         "Puzzle",
         "Roles with Asymmetric Information",
-        "Scenario / Mission / Campaign Game",
+        "Scenario", "Mission", "Campaign Game",
         "Storytelling"
       ],
       "language": "es",
@@ -9797,7 +9796,7 @@
         "Cooperative Game",
         "Exploration",
         "Move Through Deck",
-        "Narrative Choice / Paragraph",
+        "Narrative Choice", "Paragraph",
         "Puzzle",
         "Storytelling"
       ],
@@ -9822,7 +9821,7 @@
       "year": 2023,
       "types": [
         "Humor",
-        "Mature / Adult",
+        "Mature",
         "Party Game",
         "Voting",
         "Word Game"
