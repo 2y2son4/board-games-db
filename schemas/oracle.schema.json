@@ -2,7 +2,7 @@
   "$schema": "http://json-schema.org/draft-07/schema#",
   "title": "OracleCard",
   "type": "object",
-  "required": ["name", "artist", "language", "description", "web"],
+  "required": ["name", "artist", "language", "description", "web", "id"],
   "properties": {
     "name": {
       "type": "string",
@@ -27,6 +27,10 @@
     },
     "web": {
       "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
     }
   },
   "additionalProperties": false

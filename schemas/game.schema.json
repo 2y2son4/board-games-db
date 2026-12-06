@@ -5,7 +5,7 @@
   "required": [
     "name", "editor", "year", "types", "language",
     "players", "time", "complexity", "rate", "image",
-    "isPlayed", "age", "bggReference", "size"
+    "isPlayed", "age", "bggReference", "size", "id"
   ],
   "properties": {
     "name": {
@@ -68,6 +68,10 @@
     "size": {
       "type": "string",
       "enum": ["xs", "s", "m", "l", "xl"]
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1
     }
   },
   "additionalProperties": false

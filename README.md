@@ -438,14 +438,6 @@ If this API is ever used beyond a personal collection:
 ┣ 📂data
 ┃ ┣ 📜games.json
 ┃ ┗ 📜oracles.json
-┣ 📂dist
-┃ ┗ 📂v1
-┃ ┣ 📂meta
-┃ ┃ ┣ 📜games.json
-┃ ┃ ┗ 📜oracles.json
-┃ ┣ 📜games.json
-┃ ┣ 📜oracles.json
-┃ ┗ 📜status.json
 ┣ 📂images
 ┃ ┣ 📂games
 ┃ ┗ 📂oracles
@@ -455,6 +447,9 @@ If this API is ever used beyond a personal collection:
 ┣ 📂scripts
 ┃ ┣ 📜build.js
 ┃ ┣ 📜generate.js
+┃ ┣ 📜import-bgg.js
+┃ ┣ 📜server.js
+┃ ┣ 📜uuid.js
 ┃ ┗ 📜validate.js
 ┣ 📂tests
 ┃ ┣ 📜generate.test.js
