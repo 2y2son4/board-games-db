@@ -22,7 +22,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 376747,
-      "size": "m"
+      "size": "m",
+      "id": "94459f61-65f0-4e67-8d44-d02063c49d81"
     },
     {
       "name": "Tranvía mortal",
@@ -47,7 +48,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 282171,
-      "size": "m"
+      "size": "m",
+      "id": "aa18ae3f-9532-4068-b644-916766d3829f"
     },
     {
       "name": "Master dater: big love edition",
@@ -72,7 +74,8 @@
       "isPlayed": true,
       "age": 0,
       "bggReference": 361088,
-      "size": "l"
+      "size": "l",
+      "id": "a7dff7a6-967a-4b78-9783-997d5c75f547"
     },
     {
       "name": "Joking hazard",
@@ -100,7 +103,8 @@
       "isPlayed": true,
       "age": 18,
       "bggReference": 193621,
-      "size": "m"
+      "size": "m",
+      "id": "b9e9ea05-f675-4975-800e-d45d9eb328f1"
     },
     {
       "name": "Joking hazard: Deck enhancement #1",
@@ -122,7 +126,8 @@
       "isPlayed": true,
       "age": 18,
       "bggReference": 224058,
-      "size": "xs"
+      "size": "xs",
+      "id": "b7e5e62e-48dc-4d43-b3d8-ecbce5e63f8a"
     },
     {
       "name": "Joking hazard: Blast from the past",
@@ -149,7 +154,8 @@
       "isPlayed": true,
       "age": 18,
       "bggReference": 211184,
-      "size": "xs"
+      "size": "xs",
+      "id": "4b5346bb-3970-454b-ba55-3e282e0b276a"
     },
     {
       "name": "Back to the future: the card game",
@@ -173,7 +179,8 @@
       "isPlayed": true,
       "age": 11,
       "bggReference": 71676,
-      "size": "s"
+      "size": "s",
+      "id": "373a8a19-d459-4ca0-9f40-c9773ae3ea46"
     },
     {
       "name": "Coup",
@@ -203,7 +210,8 @@
       "isPlayed": true,
       "age": 13,
       "bggReference": 131357,
-      "size": "s"
+      "size": "s",
+      "id": "6b089fd3-a89d-4c76-9c4f-36fe0ed1ba97"
     },
     {
       "name": "Coup: reformation",
@@ -233,7 +241,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 148931,
-      "size": "s"
+      "size": "s",
+      "id": "913fb393-bdd6-4ca1-9f93-fedbd25a319c"
     },
     {
       "name": "Saqueadores",
@@ -257,7 +266,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 199780,
-      "size": "s"
+      "size": "s",
+      "id": "428df465-dc97-4b12-847d-3a17c1ce0d88"
     },
     {
       "name": "Cabo (2nd edition)",
@@ -282,7 +292,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 271321,
-      "size": "s"
+      "size": "s",
+      "id": "d4aaef85-d11c-424e-b9f6-47359454d56e"
     },
     {
       "name": "3 secretos",
@@ -305,7 +316,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 218314,
-      "size": "s"
+      "size": "s",
+      "id": "a09d8eda-5db5-4f11-8356-c266e042e552"
     },
     {
       "name": "Narabi",
@@ -330,7 +342,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 257836,
-      "size": "xs"
+      "size": "xs",
+      "id": "e76e3e58-4201-4c74-ae70-8678f71359da"
     },
     {
       "name": "Dungeon Mayhem",
@@ -358,7 +371,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 260300,
-      "size": "s"
+      "size": "s",
+      "id": "29a10c5e-6adf-4da9-a316-1894cbfc38a3"
     },
     {
       "name": "Karma",
@@ -380,7 +394,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 158268,
-      "size": "xs"
+      "size": "xs",
+      "id": "bc326dbc-4efc-40f6-9bee-9dbe6e937e4d"
     },
     {
       "name": "The Mind",
@@ -405,7 +420,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 244992,
-      "size": "xs"
+      "size": "xs",
+      "id": "e076a15d-9ca7-41c5-b2bc-063ee324dc44"
     },
     {
       "name": "Chrononauts",
@@ -437,7 +453,8 @@
       "isPlayed": true,
       "age": 11,
       "bggReference": 815,
-      "size": "s"
+      "size": "s",
+      "id": "aac979c8-7d40-430f-8691-b2ec6bb21577"
     },
     {
       "name": "Jumble Jam",
@@ -461,7 +478,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 268543,
-      "size": "s"
+      "size": "s",
+      "id": "2a1aadf5-75c7-492e-8895-1751322cdb60"
     },
     {
       "name": "Ramen Ink",
@@ -483,7 +501,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 292507,
-      "size": "s"
+      "size": "s",
+      "id": "46a242c3-1da4-466c-a907-5fc1136f876c"
     },
     {
       "name": "Sencha",
@@ -508,7 +527,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 277109,
-      "size": "s"
+      "size": "s",
+      "id": "2c044e8d-de64-4a26-a8f9-168261a1f280"
     },
     {
       "name": "Unánimo Party",
@@ -530,7 +550,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 261614,
-      "size": "s"
+      "size": "s",
+      "id": "c2a9ece4-4892-416b-acd2-c61f4b253aea"
     },
     {
       "name": "Point City",
@@ -554,7 +575,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 368017,
-      "size": "m"
+      "size": "m",
+      "id": "a5f57642-b7f5-48c5-aec9-d6ee4e365c8f"
     },
     {
       "name": "Point City: Kickstarter promo",
@@ -575,7 +597,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 8339373,
-      "size": "xs"
+      "size": "xs",
+      "id": "a760c3f3-d517-42e4-a3b7-2b9489aea9e5"
     },
     {
       "name": "Truffle shuffle",
@@ -598,7 +621,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 298060,
-      "size": "s"
+      "size": "s",
+      "id": "c46c86e1-cdb8-4724-9b6e-a9eaaf03ec78"
     },
     {
       "name": "Unstable unicorns: NSFW",
@@ -625,7 +649,8 @@
       "isPlayed": true,
       "age": 21,
       "bggReference": 287952,
-      "size": "s"
+      "size": "s",
+      "id": "6be7e1bd-7952-4072-bc42-361bbb9e7f4a"
     },
     {
       "name": "Unstable unicorns: rainbow apocalypse",
@@ -652,7 +677,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 243566,
-      "size": "xs"
+      "size": "xs",
+      "id": "e60eb499-2123-42d9-adcc-2b637839a7d5"
     },
     {
       "name": "Unstable unicorns: adventures",
@@ -680,7 +706,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 311080,
-      "size": "xs"
+      "size": "xs",
+      "id": "e8e8996f-ba75-4f5c-a502-f05759fa1b08"
     },
     {
       "name": "Matrioska",
@@ -704,7 +731,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 192185,
-      "size": "s"
+      "size": "s",
+      "id": "23cef4d2-c81b-462b-92b4-6a49cf5674c9"
     },
     {
       "name": "Sushi Go!",
@@ -732,7 +760,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 133473,
-      "size": "s"
+      "size": "s",
+      "id": "582a3b11-1c23-45b5-b36e-9689f8359ee3"
     },
     {
       "name": "Exploding kittens",
@@ -762,7 +791,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 172225,
-      "size": "m"
+      "size": "m",
+      "id": "3d821944-56d7-4293-8771-7990dcd57425"
     },
     {
       "name": "Exploding kittens: Streaking Kittens",
@@ -792,7 +822,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 260214,
-      "size": "xs"
+      "size": "xs",
+      "id": "5d06078d-d6a7-4004-bfb5-253f40712abe"
     },
     {
       "name": "Zombie kittens",
@@ -820,7 +851,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 362202,
-      "size": "m"
+      "size": "m",
+      "id": "acba6e44-50c1-4d06-8948-c711b34f6100"
     },
     {
       "name": "Virus!",
@@ -845,7 +877,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 180020,
-      "size": "m"
+      "size": "m",
+      "id": "96404449-fb89-4fc1-8640-7ea56b4a80c0"
     },
     {
       "name": "Virus 2! Evolution",
@@ -872,7 +905,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 266667,
-      "size": "s"
+      "size": "s",
+      "id": "7d7b759f-933b-486b-af04-a397348a79f1"
     },
     {
       "name": "Virus! Halloween",
@@ -899,7 +933,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 323242,
-      "size": "xs"
+      "size": "xs",
+      "id": "d76053d2-48b8-488c-a359-5be70a64b90c"
     },
     {
       "name": "Jinx",
@@ -921,7 +956,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "4a466940-3b98-4f6b-9510-859ad6e5f29e"
     },
     {
       "name": "Saboteur",
@@ -955,7 +991,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 9220,
-      "size": "s"
+      "size": "s",
+      "id": "06f5fb97-35f2-47ce-88c3-e69254811b4b"
     },
     {
       "name": "Saboteur 2: expansion",
@@ -988,7 +1025,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 91072,
-      "size": "s"
+      "size": "s",
+      "id": "920dcbd1-d6fb-465d-b9f0-2bccd19de1d4"
     },
     {
       "name": "One night ultimate werewolf",
@@ -1019,7 +1057,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 147949,
-      "size": "m"
+      "size": "m",
+      "id": "c895fb7b-ffe3-4098-8f20-064c9563b657"
     },
     {
       "name": "One night ultimate vampire",
@@ -1050,7 +1089,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 180956,
-      "size": "s"
+      "size": "s",
+      "id": "c1ca47cc-1a59-4592-b92c-63e23da0a909"
     },
     {
       "name": "One night ultimate alien",
@@ -1081,7 +1121,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 204431,
-      "size": "s"
+      "size": "s",
+      "id": "ee87b0e7-08e0-41a7-ac6a-c9c3921792fa"
     },
     {
       "name": "Bears Vs. Babies",
@@ -1110,7 +1151,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 211534,
-      "size": "m"
+      "size": "m",
+      "id": "4b667056-272d-4a5d-8271-83ccc7f6716b"
     },
     {
       "name": "Bears Vs. Babies: NSFW expansion pack",
@@ -1131,7 +1173,8 @@
       "isPlayed": true,
       "age": 18,
       "bggReference": 211926,
-      "size": "xs"
+      "size": "xs",
+      "id": "6527edf9-db77-4355-82b4-e626c089749d"
     },
     {
       "name": "Happy salmon",
@@ -1156,7 +1199,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 194626,
-      "size": "m"
+      "size": "m",
+      "id": "6d1d1d10-d3c1-4cb0-a1c1-2eb5039c4527"
     },
     {
       "name": "En una escala de 1 a T-Rex",
@@ -1179,7 +1223,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 289018,
-      "size": "m"
+      "size": "m",
+      "id": "01d9522f-9bd7-4e94-b71d-cc6119ec36cc"
     },
     {
       "name": "Skyjo Action",
@@ -1201,7 +1246,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 301242,
-      "size": "s"
+      "size": "s",
+      "id": "3ecf4df9-13c7-46fb-aa16-1ce8ad66badd"
     },
     {
       "name": "Kimono",
@@ -1226,7 +1272,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 407286,
-      "size": "m"
+      "size": "m",
+      "id": "26f49eec-4656-4ce0-87d4-3b916b08b275"
     },
     {
       "name": "Mascarade",
@@ -1253,7 +1300,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 139030,
-      "size": "s"
+      "size": "s",
+      "id": "557c8017-473e-4084-8e9c-6144df927edd"
     },
     {
       "name": "Secrets",
@@ -1284,7 +1332,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 200847,
-      "size": "s"
+      "size": "s",
+      "id": "618ac4d3-4a00-41af-ba85-e8f6834ee612"
     },
     {
       "name": "Munchkin",
@@ -1312,7 +1361,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 1927,
-      "size": "m"
+      "size": "m",
+      "id": "a27d7a39-880c-4716-af59-bb4187f5a0b1"
     },
     {
       "name": "Adventure Time Card Wars: Princess Bubblegum vs. Lumpy Space Princess",
@@ -1336,7 +1386,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 158978,
-      "size": "m"
+      "size": "m",
+      "id": "c1e79243-45f6-4fc5-a9f5-5957f0d6da36"
     },
     {
       "name": "Stay cool",
@@ -1360,7 +1411,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 267475,
-      "size": "m"
+      "size": "m",
+      "id": "6c4a8ed9-9836-4e54-a37d-accdde26c394"
     },
     {
       "name": "Anomia",
@@ -1386,7 +1438,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 67877,
-      "size": "s"
+      "size": "s",
+      "id": "b65591f4-def8-4c9c-8096-c7de4e5a6b50"
     },
     {
       "name": "So clover",
@@ -1410,7 +1463,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 329839,
-      "size": "m"
+      "size": "m",
+      "id": "fdc83e3e-3c36-4a73-891e-f57080afb4ec"
     },
     {
       "name": "Código secreto Dúo",
@@ -1436,7 +1490,8 @@
       "isPlayed": true,
       "age": 11,
       "bggReference": 224037,
-      "size": "m"
+      "size": "m",
+      "id": "797b3bab-34b4-41f2-9621-325f0fbd270c"
     },
     {
       "name": "Macedonia de letras",
@@ -1463,7 +1518,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 275467,
-      "size": "m"
+      "size": "m",
+      "id": "c9ec0014-1e03-44ce-bfdb-1f9d5d664892"
     },
     {
       "name": "Mars attacks: juego de dados",
@@ -1487,7 +1543,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 155119,
-      "size": "m"
+      "size": "m",
+      "id": "4edb5d37-9cfd-46fc-991c-c39ed7892794"
     },
     {
       "name": "Power plants",
@@ -1513,7 +1570,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 341974,
-      "size": "m"
+      "size": "m",
+      "id": "f5e24953-cc5f-4ab3-b059-6743d49de130"
     },
     {
       "name": "Caballeros arcoíris",
@@ -1538,7 +1596,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 251987,
-      "size": "s"
+      "size": "s",
+      "id": "92e89f8d-77e2-4026-871d-e547fed25f9f"
     },
     {
       "name": "Decrypto: Laserdrive",
@@ -1565,7 +1624,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 273938,
-      "size": "s"
+      "size": "s",
+      "id": "f6135263-d2bf-436d-9fb3-a6885c97dc10"
     },
     {
       "name": "Ninja Dice",
@@ -1589,7 +1649,8 @@
       "isPlayed": false,
       "age": 9,
       "bggReference": 136587,
-      "size": "s"
+      "size": "s",
+      "id": "eff83c8e-160c-4451-89b9-dcec87f625dd"
     },
     {
       "name": "Social train",
@@ -1612,7 +1673,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 280202,
-      "size": "m"
+      "size": "m",
+      "id": "c76541b0-2381-4cd1-9dee-1619e532808d"
     },
     {
       "name": "Alta tensión: el juego de cartas",
@@ -1637,7 +1699,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 203780,
-      "size": "m"
+      "size": "m",
+      "id": "b8b3acde-6ffe-44b5-a039-31d5c8ee22ef"
     },
     {
       "name": "¡Viva el Rey!",
@@ -1666,7 +1729,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 7806,
-      "size": "m"
+      "size": "m",
+      "id": "5719af68-3b4b-4a0f-9347-458e0ee28dec"
     },
     {
       "name": "La leyenda del cerezo que florece cada diez años",
@@ -1690,7 +1754,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 220784,
-      "size": "m"
+      "size": "m",
+      "id": "a3992c5b-9c74-4609-b9b4-acfd396a7a04"
     },
     {
       "name": "Munchkin Gloom",
@@ -1717,7 +1782,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 164110,
-      "size": "m"
+      "size": "m",
+      "id": "dcb6c82d-a7d0-4ad1-99ea-b1082c84fb0b"
     },
     {
       "name": "Gloom",
@@ -1745,7 +1811,8 @@
       "isPlayed": true,
       "age": 13,
       "bggReference": 12692,
-      "size": "s"
+      "size": "s",
+      "id": "2ae2d6e1-08e5-48f9-8a9d-134c61bfcf8d"
     },
     {
       "name": "Gloom: Expediciones Desventuradas",
@@ -1773,7 +1840,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 37654,
-      "size": "s"
+      "size": "s",
+      "id": "bc1fa5cc-68af-4044-88c0-499af0b8834e"
     },
     {
       "name": "Gloom: invitados inoportunos",
@@ -1802,7 +1870,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 25621,
-      "size": "s"
+      "size": "s",
+      "id": "f8b2516a-912b-4f78-a5e5-40d1fc3909c9"
     },
     {
       "name": "La fiesta",
@@ -1828,7 +1897,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 232300,
-      "size": "s"
+      "size": "s",
+      "id": "29a57c85-421b-4d82-81ba-610b7bcfa9a4"
     },
     {
       "name": "Muchachada Nui: el juego de mesa",
@@ -1853,7 +1923,8 @@
       "isPlayed": true,
       "age": 13,
       "bggReference": 84797,
-      "size": "l"
+      "size": "l",
+      "id": "c1e5f20b-e47b-4456-b1b4-35aa92679ff6"
     },
     {
       "name": "Speed cups⁶",
@@ -1874,7 +1945,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 257967,
-      "size": "m"
+      "size": "m",
+      "id": "59c7d065-ebe9-4eec-aab2-cf71ba279a85"
     },
     {
       "name": "Speed cups²",
@@ -1897,7 +1969,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 158100,
-      "size": "s"
+      "size": "s",
+      "id": "1baa181f-382b-454d-ac92-69c1971abb05"
     },
     {
       "name": "El juego de las baldosas de Antoni Gaudí",
@@ -1920,7 +1993,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 4437,
-      "size": "m"
+      "size": "m",
+      "id": "1721a4ac-aeb7-45bd-87b8-943d7d6d81e3"
     },
     {
       "name": "The Island",
@@ -1954,7 +2028,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 2653,
-      "size": "l"
+      "size": "l",
+      "id": "39c5e6e6-6908-4050-9735-5bb8e3d25185"
     },
     {
       "name": "Tags",
@@ -1978,7 +2053,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 248002,
-      "size": "l"
+      "size": "l",
+      "id": "036af929-7328-477f-a921-66bb3176b21c"
     },
     {
       "name": "King of Tokyo",
@@ -2010,7 +2086,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 70323,
-      "size": "l"
+      "size": "l",
+      "id": "5a0f17fe-da22-4630-b91d-261c76fe9039"
     },
     {
       "name": "Wordsmith",
@@ -2034,7 +2111,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 274296,
-      "size": "l"
+      "size": "l",
+      "id": "a1737e4f-dd9c-4c94-af88-74c65b16be2a"
     },
     {
       "name": "Mandala Stones",
@@ -2060,7 +2138,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 317504,
-      "size": "l"
+      "size": "l",
+      "id": "49606641-f728-408e-b6e1-c7ba76c37196"
     },
     {
       "name": "Doodle rush",
@@ -2086,7 +2165,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 232090,
-      "size": "l"
+      "size": "l",
+      "id": "75248ea3-58e8-4477-b9d2-f354ad91661e"
     },
     {
       "name": "Drunken sailor",
@@ -2110,7 +2190,8 @@
       "isPlayed": true,
       "age": 17,
       "bggReference": 233994,
-      "size": "l"
+      "size": "l",
+      "id": "fcb99f8a-d8da-4cc3-878f-c9e645729b10"
     },
     {
       "name": "Fit to print",
@@ -2143,7 +2224,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 352574,
-      "size": "l"
+      "size": "l",
+      "id": "41aa0f2c-4e17-412b-8fa5-bab21e8cefc6"
     },
     {
       "name": "Fit To Print: Game Breaking News Mini-Expansion",
@@ -2177,7 +2259,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 400127,
-      "size": "xs"
+      "size": "xs",
+      "id": "ab016a59-4bb2-413c-86f8-61d230952032"
     },
     {
       "name": "Who am I and what am I doing?",
@@ -2200,7 +2283,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 395638,
-      "size": "xs"
+      "size": "xs",
+      "id": "55256906-b43c-423a-b86b-8d0dbe59920d"
     },
     {
       "name": "Uno Flip!",
@@ -2224,7 +2308,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 271460,
-      "size": "xs"
+      "size": "xs",
+      "id": "e552c228-84ff-4529-a56e-8029e97e759b"
     },
     {
       "name": "Cluedo suspect",
@@ -2249,7 +2334,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 88922,
-      "size": "xs"
+      "size": "xs",
+      "id": "b7df80cd-69c3-424a-808d-70842f2cb2bf"
     },
     {
       "name": "Ugga Buuga",
@@ -2275,7 +2361,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 106753,
-      "size": "xs"
+      "size": "xs",
+      "id": "27b6d2e4-0051-4436-8dea-627d5324f044"
     },
     {
       "name": "Black mirror: caída en picado",
@@ -2302,7 +2389,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 265316,
-      "size": "m"
+      "size": "m",
+      "id": "3f305cd7-0809-4d59-80f7-b23a1e8130c0"
     },
     {
       "name": "Organ attack",
@@ -2330,7 +2418,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 201406,
-      "size": "s"
+      "size": "s",
+      "id": "62392220-9ff4-453a-a06f-0b6284723808"
     },
     {
       "name": "Dr. Jekyll and Mr. Hyde",
@@ -2353,7 +2442,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 686,
-      "size": "s"
+      "size": "s",
+      "id": "04956e28-442d-4311-b063-cd42101f46bf"
     },
     {
       "name": "The Game",
@@ -2379,7 +2469,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 173090,
-      "size": "xs"
+      "size": "xs",
+      "id": "9209ead0-85fd-4356-91d5-832eb4e966c3"
     },
     {
       "name": "The Game: Face to Face",
@@ -2401,7 +2492,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 236461,
-      "size": "xs"
+      "size": "xs",
+      "id": "d299798d-bd18-4876-a9f7-a8cae2deecac"
     },
     {
       "name": "Kontour",
@@ -2424,7 +2516,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 242328,
-      "size": "xs"
+      "size": "xs",
+      "id": "d0761ba3-e3af-4b80-85f8-ec1b1d2ca0b9"
     },
     {
       "name": "Codex naturalis",
@@ -2450,7 +2543,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 314503,
-      "size": "xs"
+      "size": "xs",
+      "id": "3c8de990-6f21-4e81-8378-3f4a6fdd9290"
     },
     {
       "name": "Skull",
@@ -2479,7 +2573,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 92415,
-      "size": "s"
+      "size": "s",
+      "id": "a8ba7660-2e1f-4616-b51d-0aa3cab45a35"
     },
     {
       "name": "Expediente dark",
@@ -2503,7 +2598,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 323882,
-      "size": "s"
+      "size": "s",
+      "id": "8915a8bd-3ce5-433a-92a3-8faf2ee8e985"
     },
     {
       "name": "Expediente X: el juego oficial",
@@ -2528,7 +2624,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 10275,
-      "size": "m"
+      "size": "m",
+      "id": "3dd079df-a3f7-4996-9de2-d74cadaa1db7"
     },
     {
       "name": "Listillo",
@@ -2552,7 +2649,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 382405,
-      "size": "m"
+      "size": "m",
+      "id": "68a71c29-0ac6-41d6-bec1-7b67878465b8"
     },
     {
       "name": "Among spaceship",
@@ -2575,7 +2673,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "66182608-a4fa-436e-8a15-b047ce337504"
     },
     {
       "name": "Mantis",
@@ -2600,7 +2699,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 358690,
-      "size": "s"
+      "size": "s",
+      "id": "9ba9b520-0017-4957-8bfa-516569cb3a57"
     },
     {
       "name": "El portero Baldomero",
@@ -2628,7 +2728,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 306745,
-      "size": "s"
+      "size": "s",
+      "id": "8d0c944d-8b92-4f8e-a63b-58c025c6d8c0"
     },
     {
       "name": "Here to slay",
@@ -2662,7 +2763,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 299252,
-      "size": "s"
+      "size": "s",
+      "id": "e1241383-20c9-4d91-8304-d20cce640b09"
     },
     {
       "name": "Here to slay: Berserkers & Necromancers",
@@ -2696,7 +2798,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 349286,
-      "size": "s"
+      "size": "s",
+      "id": "5724347f-40f9-4dbf-b791-ea7063f97e88"
     },
     {
       "name": "Here to slay: Warriors & Druids",
@@ -2730,7 +2833,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 321259,
-      "size": "s"
+      "size": "s",
+      "id": "601147b4-5f72-4d62-9de2-39efbb867061"
     },
     {
       "name": "Trash pandas",
@@ -2760,7 +2864,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 216439,
-      "size": "s"
+      "size": "s",
+      "id": "ab2b0e2a-c7b1-4f3b-bdb1-2497d21bdbff"
     },
     {
       "name": "Kingz",
@@ -2783,7 +2888,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 199401,
-      "size": "s"
+      "size": "s",
+      "id": "97c56cd1-87c7-448b-b2a1-64585ed04fd4"
     },
     {
       "name": "Secret Hitler",
@@ -2816,7 +2922,8 @@
       "isPlayed": true,
       "age": 13,
       "bggReference": 188834,
-      "size": "m"
+      "size": "m",
+      "id": "43ec769e-2aa3-4db7-afb4-124ee80ef792"
     },
     {
       "name": "Cold case: una historia de muerte",
@@ -2840,7 +2947,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 337863,
-      "size": "m"
+      "size": "m",
+      "id": "bd57232f-2d4f-4447-912f-81b3e8c45a91"
     },
     {
       "name": "Taco, cat, goat, cheese, pizza",
@@ -2870,7 +2978,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 253664,
-      "size": "xs"
+      "size": "xs",
+      "id": "ad2fcf0d-a47d-4460-939c-7c62f949d407"
     },
     {
       "name": "The Grimwood",
@@ -2894,7 +3003,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 186947,
-      "size": "xs"
+      "size": "xs",
+      "id": "305285eb-a111-4f0a-b0e5-dbda2503f7ab"
     },
     {
       "name": "More or Less: How Good Is Your Judgement?",
@@ -2916,7 +3026,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 371953,
-      "size": "xs"
+      "size": "xs",
+      "id": "c36779ad-dbcb-4722-bfa4-fe1d99acb810"
     },
     {
       "name": "Shot in the dark: The Ultimate Unorthodox Quiz",
@@ -2940,7 +3051,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 297386,
-      "size": "xs"
+      "size": "xs",
+      "id": "24686306-6554-4e95-91f9-cea7d8cb2b0e"
     },
     {
       "name": "Micro Roma",
@@ -2967,7 +3079,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 171721,
-      "size": "xs"
+      "size": "xs",
+      "id": "a83f5166-4694-49db-8e29-ce32fa48c027"
     },
     {
       "name": "Fluxx",
@@ -2990,7 +3103,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 258,
-      "size": "s"
+      "size": "s",
+      "id": "7903c81a-9068-413a-aab8-7afcf6b4206b"
     },
     {
       "name": "Feministime: La Espiral del Tiempo Feminista",
@@ -3012,7 +3126,8 @@
       "isPlayed": true,
       "age": 0,
       "bggReference": 411899,
-      "size": "s"
+      "size": "s",
+      "id": "1c6f5763-31a7-4f68-bbc7-15f3442bb1e7"
     },
     {
       "name": "Deep sea adventure",
@@ -3039,7 +3154,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 169654,
-      "size": "xs"
+      "size": "xs",
+      "id": "dd8266b1-d40e-44a6-b2d2-20f02e8ee825"
     },
     {
       "name": "Sriracha the game",
@@ -3063,7 +3179,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 347029,
-      "size": "s"
+      "size": "s",
+      "id": "3e7019f0-48df-4c23-bf66-e2a58eef22c6"
     },
     {
       "name": "Werewolves of Miller's Hollow",
@@ -3094,7 +3211,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 25821,
-      "size": "xs"
+      "size": "xs",
+      "id": "3a6c2675-957b-470c-b718-87f521ffb647"
     },
     {
       "name": "A prueba de retos",
@@ -3115,7 +3233,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 394134,
-      "size": "m"
+      "size": "m",
+      "id": "a817bf27-0fc4-4fa5-804f-e4e193fa6453"
     },
     {
       "name": "Petrichor",
@@ -3141,7 +3260,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 210274,
-      "size": "l"
+      "size": "l",
+      "id": "66239917-a57d-47df-a138-9b28de7e3c3d"
     },
     {
       "name": "Hanabi",
@@ -3169,7 +3289,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 98778,
-      "size": "xs"
+      "size": "xs",
+      "id": "e5ed57a5-0ebd-4fbc-9d3f-19b7dafb22ff"
     },
     {
       "name": "Arkham Noir #1: los asesinatos del culto de la Bruja",
@@ -3197,7 +3318,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 225729,
-      "size": "s"
+      "size": "s",
+      "id": "b5ad95e5-f331-4222-b76d-732a07e9fc58"
     },
     {
       "name": "Spoilers: Edición definitiva",
@@ -3223,7 +3345,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 348535,
-      "size": "m"
+      "size": "m",
+      "id": "4d7cc3d8-8eb6-4a77-88a6-d0576fc0e8e7"
     },
     {
       "name": "Imagine",
@@ -3247,7 +3370,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 191894,
-      "size": "m"
+      "size": "m",
+      "id": "813d13cf-5400-4982-8c84-1adf3d0dd93f"
     },
     {
       "name": "F**k: the game",
@@ -3271,7 +3395,8 @@
       "isPlayed": true,
       "age": 18,
       "bggReference": 182168,
-      "size": "xs"
+      "size": "xs",
+      "id": "3348abb0-8405-49f7-bcf2-821ec9042d21"
     },
     {
       "name": "Paris: la cité de la Lumière",
@@ -3299,7 +3424,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 276498,
-      "size": "m"
+      "size": "m",
+      "id": "e59f743a-927b-4d19-97ac-e1fc285a355a"
     },
     {
       "name": "Paris: Eiffel",
@@ -3323,7 +3449,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 331654,
-      "size": "s"
+      "size": "s",
+      "id": "5f979690-a5db-4cff-a7c6-1525b440fea3"
     },
     {
       "name": "Mix it (monster edition)",
@@ -3346,7 +3473,8 @@
       "isPlayed": true,
       "age": 5,
       "bggReference": 177843,
-      "size": "xs"
+      "size": "xs",
+      "id": "dd21ab25-6b4f-406e-aa22-15ec3ebd0eae"
     },
     {
       "name": "El Jurado 1 - El Caso de las Carpas Doradas",
@@ -3372,7 +3500,8 @@
       "isPlayed": true,
       "age": 15,
       "bggReference": 298740,
-      "size": "xs"
+      "size": "xs",
+      "id": "82166838-4060-4304-8208-4799ba3acba0"
     },
     {
       "name": "Antarctica",
@@ -3398,7 +3527,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 342987,
-      "size": "xs"
+      "size": "xs",
+      "id": "57f2a856-c0a9-40e4-9920-53922af3bf03"
     },
     {
       "name": "Nightmare",
@@ -3426,7 +3556,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 319135,
-      "size": "l"
+      "size": "l",
+      "id": "576ce0d7-8a22-4b61-baee-809faea83c8b"
     },
     {
       "name": "Espías en la sombra",
@@ -3450,7 +3581,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 300148,
-      "size": "m"
+      "size": "m",
+      "id": "60ef4cd6-e3f6-4c7d-bb17-7cad3eeebb82"
     },
     {
       "name": "Garabatos y mazmorras",
@@ -3475,7 +3607,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 299939,
-      "size": "m"
+      "size": "m",
+      "id": "42e325d5-aa53-46b6-b8e6-f45fe7bc3c68"
     },
     {
       "name": "Loading",
@@ -3502,7 +3635,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 329293,
-      "size": "s"
+      "size": "s",
+      "id": "ce65b3fa-f0e1-429a-92ca-6db6067001d9"
     },
     {
       "name": "Terra Mare",
@@ -3532,7 +3666,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 336929,
-      "size": "m"
+      "size": "m",
+      "id": "0ac1e67b-5898-48d0-aad6-0214d6f1b48f"
     },
     {
       "name": "Railroad ink: azul profundo",
@@ -3562,7 +3697,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 245654,
-      "size": "s"
+      "size": "s",
+      "id": "81e9c5a7-225b-441e-a5f7-a9f65c398171"
     },
     {
       "name": "Arkham Noir #2: Invocado por el Trueno",
@@ -3589,7 +3725,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 257839,
-      "size": "s"
+      "size": "s",
+      "id": "52b1425c-70ee-4068-88eb-5db176625afb"
     },
     {
       "name": "Arkham Noir #3: Abismos Infinitos de Oscuridad",
@@ -3616,7 +3753,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 337070,
-      "size": "s"
+      "size": "s",
+      "id": "28cec7aa-77cd-4384-8bfe-33ffbd7f4b50"
     },
     {
       "name": "Detective: Sigue la Pista",
@@ -3642,7 +3780,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 299442,
-      "size": "l"
+      "size": "l",
+      "id": "02624f0e-cf78-4336-b43a-e1f92f173932"
     },
     {
       "name": "Mr. Jack",
@@ -3667,7 +3806,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 21763,
-      "size": "m"
+      "size": "m",
+      "id": "bbc592d5-09e2-42b2-a662-6cb435f24015"
     },
     {
       "name": "Lost Cities: Roll & Write",
@@ -3690,7 +3830,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 327831,
-      "size": "s"
+      "size": "s",
+      "id": "413783b4-2442-4f55-baa0-171868d2a4a3"
     },
     {
       "name": "Detective: A Modern Crime Board Game",
@@ -3715,7 +3856,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 223321,
-      "size": "l"
+      "size": "l",
+      "id": "664386ef-e54c-4c79-ad26-2c76d5dada3f"
     },
     {
       "name": "Pictomania (Second edition)",
@@ -3741,7 +3883,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 252526,
-      "size": "l"
+      "size": "l",
+      "id": "2a237c33-1ef1-4b4a-811f-96139e49df24"
     },
     {
       "name": "Magnetism",
@@ -3763,7 +3906,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "f327cf99-9e0b-4376-9bc7-26bc5029863c"
     },
     {
       "name": "Funky pollo",
@@ -3788,7 +3932,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 246693,
-      "size": "s"
+      "size": "s",
+      "id": "53c6f432-6ddf-4245-b7e6-ae54eddeb38c"
     },
     {
       "name": "Love letter",
@@ -3815,7 +3960,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 277085,
-      "size": "s"
+      "size": "s",
+      "id": "8e2ff996-243c-43e9-8acb-815349f4e849"
     },
     {
       "name": "Avalon",
@@ -3851,7 +3997,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 128882,
-      "size": "m"
+      "size": "m",
+      "id": "1591dd56-287f-4705-bf12-52f74865785d"
     },
     {
       "name": "Behind the campaign",
@@ -3873,7 +4020,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 0,
-      "size": "m"
+      "size": "m",
+      "id": "131e47aa-2c66-41b2-9eaf-766c66429253"
     },
     {
       "name": "War of Roshambo: Kingdom clash",
@@ -3895,7 +4043,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "ec25091b-2b7b-4991-b559-f36b2c8bc856"
     },
     {
       "name": "The mind fullness game",
@@ -3917,7 +4066,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "a90929b1-f45c-4952-b1d2-12bdfa5d9a46"
     },
     {
       "name": "Canvas",
@@ -3947,7 +4097,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 290236,
-      "size": "m"
+      "size": "m",
+      "id": "f150abf0-4a9e-4c8e-a727-b1fb32ed27b0"
     },
     {
       "name": "Canvas: Reflections",
@@ -3973,7 +4124,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 335172,
-      "size": "m"
+      "size": "m",
+      "id": "73c7d574-b5e0-4441-a6c3-ce228fa158ca"
     },
     {
       "name": "Railroad ink: amarillo brillante",
@@ -4003,7 +4155,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 306882,
-      "size": "s"
+      "size": "s",
+      "id": "b34adc1b-ce3e-457b-a72f-542529f25a85"
     },
     {
       "name": "Pixelate",
@@ -4027,7 +4180,8 @@
       "isPlayed": true,
       "age": 6,
       "bggReference": 363677,
-      "size": "s"
+      "size": "s",
+      "id": "caf04e42-53b9-422c-8bd6-1d4d3a08b075"
     },
     {
       "name": "That's not a hat",
@@ -4051,7 +4205,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 375651,
-      "size": "s"
+      "size": "s",
+      "id": "97c9b2d5-5002-4eee-afda-e567b7dc1e1c"
     },
     {
       "name": "Sushi bar",
@@ -4076,7 +4231,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 37400,
-      "size": "s"
+      "size": "s",
+      "id": "2fb1de3f-e68d-4726-b6a8-2596cea81078"
     },
     {
       "name": "Sonora",
@@ -4106,7 +4262,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 296626,
-      "size": "l"
+      "size": "l",
+      "id": "ac27aa07-4257-4aef-bfc0-88284d491b2e"
     },
     {
       "name": "Obscurio",
@@ -4136,7 +4293,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 273477,
-      "size": "l"
+      "size": "l",
+      "id": "c3c51ff4-902c-43a5-a14e-c316d53a9473"
     },
     {
       "name": "Clic: la foto perfecta",
@@ -4164,7 +4322,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 299963,
-      "size": "l"
+      "size": "l",
+      "id": "7f536454-edaf-4895-a002-003254f9da84"
     },
     {
       "name": "Cat café",
@@ -4190,7 +4349,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 279135,
-      "size": "s"
+      "size": "s",
+      "id": "05e27a90-1065-4621-85d0-c0139d9ede5d"
     },
     {
       "name": "Papageno",
@@ -4214,7 +4374,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 299573,
-      "size": "xs"
+      "size": "xs",
+      "id": "bafd5ae0-69d2-4e67-b4c5-7cf6be3307df"
     },
     {
       "name": "Illusion",
@@ -4236,7 +4397,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 244995,
-      "size": "xs"
+      "size": "xs",
+      "id": "40593015-47e8-48ed-ac12-fcbb10ac33bc"
     },
     {
       "name": "Roll to the top",
@@ -4261,7 +4423,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 240225,
-      "size": "m"
+      "size": "m",
+      "id": "1301ee74-bb4d-4b5c-b298-d2aceb45c43a"
     },
     {
       "name": "Diáspora zero",
@@ -4287,7 +4450,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 399350,
-      "size": "xs"
+      "size": "xs",
+      "id": "23e0f1da-2f3a-4846-b6e4-ce14fae119b1"
     },
     {
       "name": "Gohut",
@@ -4310,7 +4474,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 382779,
-      "size": "m"
+      "size": "m",
+      "id": "b42b88b9-2d87-4df6-9de9-12166f6cc99e"
     },
     {
       "name": "Circo maldito",
@@ -4334,7 +4499,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 329714,
-      "size": "l"
+      "size": "l",
+      "id": "7646828a-5c56-4307-9751-ec188e23a734"
     },
     {
       "name": "Convalence",
@@ -4360,7 +4526,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 184663,
-      "size": "m"
+      "size": "m",
+      "id": "6256034a-72aa-4368-9024-a07f7ef80ed1"
     },
     {
       "name": "El secreto de Amelia",
@@ -4388,7 +4555,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 341546,
-      "size": "m"
+      "size": "m",
+      "id": "c5753aac-7135-4924-8f94-37f91998dd5b"
     },
     {
       "name": "Perspectives",
@@ -4413,7 +4581,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 400995,
-      "size": "m"
+      "size": "m",
+      "id": "c2dc8a63-760e-43c8-9dc3-a52e7cf19ada"
     },
     {
       "name": "Astra",
@@ -4446,7 +4615,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 369270,
-      "size": "l"
+      "size": "l",
+      "id": "3e5617c3-5d82-43b5-9872-2bb032f9a03f"
     },
     {
       "name": "Nobel run",
@@ -4471,7 +4641,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 340789,
-      "size": "s"
+      "size": "s",
+      "id": "0ee9e316-4422-48ea-adf5-5ec555622bb2"
     },
     {
       "name": "Turing machine",
@@ -4496,7 +4667,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 356123,
-      "size": "l"
+      "size": "l",
+      "id": "45448ee9-0b40-43c8-9e12-fe04cc9c35e0"
     },
     {
       "name": "Astra: paquete de cartas promo",
@@ -4524,7 +4696,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 369874,
-      "size": "xs"
+      "size": "xs",
+      "id": "30bbe6d1-8cfe-41ae-a494-81f497b866f0"
     },
     {
       "name": "Próxima estación: Tokyo",
@@ -4551,7 +4724,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 380165,
-      "size": "s"
+      "size": "s",
+      "id": "598f0276-2c34-44cd-b8de-13fb16da7d15"
     },
     {
       "name": "Arraial",
@@ -4576,7 +4750,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 246150,
-      "size": "l"
+      "size": "l",
+      "id": "25b7570a-f3a4-46a8-b793-8aa93d4c1dfe"
     },
     {
       "name": "Concept",
@@ -4602,7 +4777,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 147151,
-      "size": "l"
+      "size": "l",
+      "id": "0f4e282f-41ac-414c-af8f-6c717396a8eb"
     },
     {
       "name": "Inicio",
@@ -4624,7 +4800,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 399688,
-      "size": "xs"
+      "size": "xs",
+      "id": "47da27e1-80cf-4256-a8ea-b679e78aecdd"
     },
     {
       "name": "Detective: Crímenes en L.A.",
@@ -4650,7 +4827,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 264005,
-      "size": "m"
+      "size": "m",
+      "id": "47774591-0a7c-45d6-96f2-7a3cb8f95f63"
     },
     {
       "name": "EXIT 9: Las Catacumbas del Terror",
@@ -4674,7 +4852,8 @@
       "isPlayed": false,
       "age": 16,
       "bggReference": 255675,
-      "size": "m"
+      "size": "m",
+      "id": "d87fe179-0d8d-40de-9861-ec2ef46e06fb"
     },
     {
       "name": "Perdidos en R'lyeh",
@@ -4699,7 +4878,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 197707,
-      "size": "s"
+      "size": "s",
+      "id": "e0d56a54-997e-4e0f-a751-e9ab420a1e78"
     },
     {
       "name": "TonTon",
@@ -4722,7 +4902,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 260704,
-      "size": "xs"
+      "size": "xs",
+      "id": "1e9575d6-ac61-4611-b56e-4c0b153cfb44"
     },
     {
       "name": "The Game: Quick & Easy",
@@ -4746,7 +4927,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 296512,
-      "size": "xs"
+      "size": "xs",
+      "id": "5fd82486-ccdd-43af-a42b-006b2c018f71"
     },
     {
       "name": "Fairy trails",
@@ -4773,7 +4955,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 288775,
-      "size": "s"
+      "size": "s",
+      "id": "97ec1f15-a26f-420c-973b-85b800b13888"
     },
     {
       "name": "Shoothit Macarra",
@@ -4796,7 +4979,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 364953,
-      "size": "xs"
+      "size": "xs",
+      "id": "3b9c373d-b5e7-422c-b113-8a0bbf250b24"
     },
     {
       "name": "Orbital",
@@ -4821,7 +5005,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 257307,
-      "size": "m"
+      "size": "m",
+      "id": "596d6278-b692-4d3e-a081-0b26f3eebb0f"
     },
     {
       "name": "Monster soup",
@@ -4842,7 +5027,8 @@
       "isPlayed": true,
       "age": 5,
       "bggReference": 316972,
-      "size": "m"
+      "size": "m",
+      "id": "8188e52a-eb1e-458f-813a-c758c2193ed0"
     },
     {
       "name": "Genios victorianos",
@@ -4867,7 +5053,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 189453,
-      "size": "l"
+      "size": "l",
+      "id": "494a7b37-368d-4b1f-bf33-a356f19257fd"
     },
     {
       "name": "Tea for 2",
@@ -4891,7 +5078,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 294448,
-      "size": "s"
+      "size": "s",
+      "id": "09777c8f-832d-4930-a5dc-25f5818b710b"
     },
     {
       "name": "¡A sacar la basura!",
@@ -4915,7 +5103,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 308768,
-      "size": "s"
+      "size": "s",
+      "id": "5efd4a68-0fcc-4890-817d-003432d10cbe"
     },
     {
       "name": "Tuareg",
@@ -4944,7 +5133,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 118048,
-      "size": "m"
+      "size": "m",
+      "id": "6f087c55-b7d4-4b4c-8df8-a90fe5ae4c53"
     },
     {
       "name": "ERA Edad Media",
@@ -4980,7 +5170,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 270971,
-      "size": "l"
+      "size": "l",
+      "id": "7fe2112a-a7e5-4fec-bb55-ce27c5a5384b"
     },
     {
       "name": "The X-Files: collectible card game",
@@ -5004,7 +5195,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 2139,
-      "size": "s"
+      "size": "s",
+      "id": "83bcb0a7-a788-4f79-ad90-4691e95f1101"
     },
     {
       "name": "Cartzzle: Exploración Extrema",
@@ -5026,7 +5218,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 371280,
-      "size": "xs"
+      "size": "xs",
+      "id": "b4cb5b06-08c2-414f-bda2-2261bd6f30b7"
     },
     {
       "name": "Topic_",
@@ -5054,7 +5247,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 351486,
-      "size": "s"
+      "size": "s",
+      "id": "487dce2e-e7a4-4edf-84da-b4ee3dfcee21"
     },
     {
       "name": "Luna Capital",
@@ -5079,7 +5273,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 323613,
-      "size": "m"
+      "size": "m",
+      "id": "bfff67d6-554a-4af1-a210-8209fc396ef6"
     },
     {
       "name": "Los Libros del Tiempo",
@@ -5105,7 +5300,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 372631,
-      "size": "l"
+      "size": "l",
+      "id": "e83f1e33-6d2f-4ffe-95cf-afcd6f1fe187"
     },
     {
       "name": "Miskadas",
@@ -5128,7 +5324,8 @@
       "isPlayed": true,
       "age": 5,
       "bggReference": 292908,
-      "size": "l"
+      "size": "l",
+      "id": "da1dd3ab-e778-46cb-8d84-13dde12287db"
     },
     {
       "name": "Detective: Temporada 1",
@@ -5156,7 +5353,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 223321,
-      "size": "l"
+      "size": "l",
+      "id": "abccabf0-664c-4463-bc37-1c31c65edb86"
     },
     {
       "name": "El misterio del Dr. Dark",
@@ -5181,7 +5379,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 281514,
-      "size": "l"
+      "size": "l",
+      "id": "0e8dcb10-34d9-43b4-bec3-f46aac892436"
     },
     {
       "name": "Hitster",
@@ -5207,7 +5406,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 318243,
-      "size": "m"
+      "size": "m",
+      "id": "f672c9ee-2203-4eeb-8b61-1abe08957095"
     },
     {
       "name": "Disc cover",
@@ -5233,7 +5433,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 366067,
-      "size": "s"
+      "size": "s",
+      "id": "9ff59017-73b2-4b9f-b749-ddcba5d9dd73"
     },
     {
       "name": "A fake artist goes to New York",
@@ -5259,7 +5460,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 135779,
-      "size": "xs"
+      "size": "xs",
+      "id": "90e9a702-55e9-4fc1-8c70-1049290623fb"
     },
     {
       "name": "Cubeez",
@@ -5282,7 +5484,8 @@
       "isPlayed": true,
       "age": 6,
       "bggReference": 241492,
-      "size": "s"
+      "size": "s",
+      "id": "393ef923-c704-4572-829d-a62793a551c9"
     },
     {
       "name": "Scout",
@@ -5306,7 +5509,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 291453,
-      "size": "xs"
+      "size": "xs",
+      "id": "fd57d10f-dbf3-4bf7-a682-1965d9e1be83"
     },
     {
       "name": "Grove",
@@ -5333,7 +5537,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 329873,
-      "size": "xs"
+      "size": "xs",
+      "id": "857500bd-6807-437a-9c34-eabdd42a9666"
     },
     {
       "name": "Wurst Case Scenario",
@@ -5358,7 +5563,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 248909,
-      "size": "s"
+      "size": "s",
+      "id": "713deaff-e6c1-491d-963f-bb34c5993f3b"
     },
     {
       "name": "The Number",
@@ -5380,7 +5586,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 307450,
-      "size": "s"
+      "size": "s",
+      "id": "6849604d-3674-4f94-b175-b00888db64b7"
     },
     {
       "name": "Rolling Ranch",
@@ -5405,7 +5612,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 249673,
-      "size": "s"
+      "size": "s",
+      "id": "d53b8daf-ee15-45e4-814f-0291a4cd0a6d"
     },
     {
       "name": "Quiz Chef",
@@ -5427,7 +5635,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 150965,
-      "size": "xs"
+      "size": "xs",
+      "id": "47837eab-2da8-42b8-b4e9-d71989782765"
     },
     {
       "name": "Illusio",
@@ -5448,7 +5657,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 38897,
-      "size": "s"
+      "size": "s",
+      "id": "ff90eb72-6f7e-443a-afb1-61f7b4655223"
     },
     {
       "name": "Winter tales",
@@ -5475,7 +5685,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 122599,
-      "size": "l"
+      "size": "l",
+      "id": "2ef85ceb-3bfc-4b51-beeb-19799654e6a7"
     },
     {
       "name": "Set",
@@ -5500,7 +5711,8 @@
       "isPlayed": true,
       "age": 6,
       "bggReference": 1198,
-      "size": "s"
+      "size": "s",
+      "id": "1beeacca-3642-48ef-86c3-f0587ddaec74"
     },
     {
       "name": "Paradox university",
@@ -5523,7 +5735,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 263168,
-      "size": "xs"
+      "size": "xs",
+      "id": "b155caf4-e49c-496d-aa5b-303795d436d8"
     },
     {
       "name": "Herbalism",
@@ -5552,7 +5765,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 231554,
-      "size": "s"
+      "size": "s",
+      "id": "269c83a4-73cd-46c3-88e3-8f31deb85929"
     },
     {
       "name": "Ensalada de puntos",
@@ -5577,7 +5791,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 274960,
-      "size": "m"
+      "size": "m",
+      "id": "d5dab718-0a81-46d2-956b-6f76f1c42cd2"
     },
     {
       "name": "City blox",
@@ -5602,7 +5817,8 @@
       "isPlayed": true,
       "age": 6,
       "bggReference": 286141,
-      "size": "l"
+      "size": "l",
+      "id": "cf996417-6b35-4f1e-bb1a-f21b106c00c4"
     },
     {
       "name": "Sumatra",
@@ -5627,7 +5843,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 313000,
-      "size": "l"
+      "size": "l",
+      "id": "8f6e3a14-e24f-48e2-b0d7-8cc014da3762"
     },
     {
       "name": "Winter",
@@ -5652,7 +5869,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 359857,
-      "size": "s"
+      "size": "s",
+      "id": "aececf8d-561b-4b7f-892e-2d0015d32217"
     },
     {
       "name": "Ragami",
@@ -5678,7 +5896,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 114863,
-      "size": "l"
+      "size": "l",
+      "id": "16597075-f9bc-4380-9ccb-0ddeff19f51b"
     },
     {
       "name": "Nocturne",
@@ -5714,7 +5933,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 393175,
-      "size": "l"
+      "size": "l",
+      "id": "7b69a448-edea-4019-9495-94079455337e"
     },
     {
       "name": "Crime zoom #1: la última carta",
@@ -5740,7 +5960,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 294235,
-      "size": "xs"
+      "size": "xs",
+      "id": "30f0a06e-39dd-403a-9e11-696996a59df2"
     },
     {
       "name": "Draw Bot",
@@ -5764,7 +5985,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 306673,
-      "size": "xs"
+      "size": "xs",
+      "id": "e9bb02e2-c79f-4d85-b904-d0114d4047cc"
     },
     {
       "name": "Yokai Sketch",
@@ -5786,7 +6008,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 371981,
-      "size": "s"
+      "size": "s",
+      "id": "d8bde385-1c6e-4e95-a7e8-55a23ca36f41"
     },
     {
       "name": "Game that song",
@@ -5809,7 +6032,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 410252,
-      "size": "xs"
+      "size": "xs",
+      "id": "d30efe2a-0136-4c92-8f90-4ec3555cd9cd"
     },
     {
       "name": "Game that song: 80's mix",
@@ -5833,7 +6057,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 410252,
-      "size": "xs"
+      "size": "xs",
+      "id": "e3a8d1ca-26fe-42fa-a850-a084829fa7a4"
     },
     {
       "name": "Game that song: 90's mix",
@@ -5857,7 +6082,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 410252,
-      "size": "xs"
+      "size": "xs",
+      "id": "bae9fff5-4093-4fc9-9607-2d5a40350e56"
     },
     {
       "name": "Game that song: 2000's mix",
@@ -5881,7 +6107,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 410252,
-      "size": "xs"
+      "size": "xs",
+      "id": "180b8cd2-4029-4af0-bfb2-1ef5364fbf67"
     },
     {
       "name": "La búsqueda del Planeta X",
@@ -5910,7 +6137,8 @@
       "isPlayed": true,
       "age": 13,
       "bggReference": 279537,
-      "size": "m"
+      "size": "m",
+      "id": "997ca0cc-405b-4a98-8643-929f32fe4dc2"
     },
     {
       "name": "La marcha del cangrejo",
@@ -5943,7 +6171,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 316632,
-      "size": "xs"
+      "size": "xs",
+      "id": "e7a1d03e-207e-405c-8b11-e14d37f30ae0"
     },
     {
       "name": "Zogen",
@@ -5970,7 +6199,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 249289,
-      "size": "xs"
+      "size": "xs",
+      "id": "fe903044-9160-40de-a907-6736c6217288"
     },
     {
       "name": "Final Girl",
@@ -5999,7 +6229,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 277659,
-      "size": "m"
+      "size": "m",
+      "id": "65d6c1db-c731-4da8-9efd-6f4c9331c875"
     },
     {
       "name": "Final Girl: Into the Void",
@@ -6021,7 +6252,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 354775,
-      "size": "m"
+      "size": "m",
+      "id": "44bcb152-6915-4ede-9f4a-2d96c330fe36"
     },
     {
       "name": "Final Girl: Terror From Above",
@@ -6043,7 +6275,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 310177,
-      "size": "m"
+      "size": "m",
+      "id": "3790a8a7-455c-4e91-9f96-3f551dd9c088"
     },
     {
       "name": "Final Girl: Panic Station 2891",
@@ -6065,7 +6298,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 354776,
-      "size": "m"
+      "size": "m",
+      "id": "055f1845-c541-4143-ade5-903aa623d3b8"
     },
     {
       "name": "Final Girl: Once Upon a Full Moon",
@@ -6087,7 +6321,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 354778,
-      "size": "m"
+      "size": "m",
+      "id": "9e568d6d-7cd1-4b48-ac78-b87a082eb9ee"
     },
     {
       "name": "Key Enigma: Hack Forward",
@@ -6112,7 +6347,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 410252,
-      "size": "m"
+      "size": "m",
+      "id": "241207c2-21b5-4040-bf00-f042dc25ae7b"
     },
     {
       "name": "Hunch!",
@@ -6137,7 +6373,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 359398,
-      "size": "l"
+      "size": "l",
+      "id": "9cb15692-c305-4f7c-ade1-0c7bfb9dba18"
     },
     {
       "name": "¡Peca tú!",
@@ -6162,7 +6399,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 292907,
-      "size": "s"
+      "size": "s",
+      "id": "f00d87ef-c91f-44af-b3ab-fb7988dee131"
     },
     {
       "name": "Medang",
@@ -6185,7 +6423,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 391161,
-      "size": "m"
+      "size": "m",
+      "id": "5fc22b0b-a1eb-43e0-b80c-442e648f1cb4"
     },
     {
       "name": "Fast shot",
@@ -6205,7 +6444,8 @@
       "isPlayed": true,
       "age": 6,
       "bggReference": 249730,
-      "size": "xs"
+      "size": "xs",
+      "id": "bdb226da-0fcc-4b02-9fa7-cad8370eab41"
     },
     {
       "name": "El soneto",
@@ -6228,7 +6468,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 204802,
-      "size": "m"
+      "size": "m",
+      "id": "7e6ce827-9777-4ce6-b966-897ed30cc4f0"
     },
     {
       "name": "Foto perfecta",
@@ -6253,7 +6494,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 360224,
-      "size": "m"
+      "size": "m",
+      "id": "e544c487-064a-4775-a8fb-308b992ab96c"
     },
     {
       "name": "Ars Universalis",
@@ -6280,7 +6522,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 151683,
-      "size": "l"
+      "size": "l",
+      "id": "8407641f-5329-4296-aca1-a0bb6c2a5112"
     },
     {
       "name": "Sky team",
@@ -6309,7 +6552,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 373106,
-      "size": "m"
+      "size": "m",
+      "id": "c052417b-0714-491d-94db-371a5d6defed"
     },
     {
       "name": "Town 77",
@@ -6335,7 +6579,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 402310,
-      "size": "xs"
+      "size": "xs",
+      "id": "e9f4eb34-2859-4a9e-9147-bc1268592cbd"
     },
     {
       "name": "Startups",
@@ -6364,7 +6609,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 223770,
-      "size": "xs"
+      "size": "xs",
+      "id": "df391336-bc41-4437-932f-a76c8f53e234"
     },
     {
       "name": "Ghost Blitz",
@@ -6392,7 +6638,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 2034769,
-      "size": "s"
+      "size": "s",
+      "id": "66b86935-6d8f-4756-a81b-8b897176b9c4"
     },
     {
       "name": "Fafnir",
@@ -6413,7 +6660,8 @@
       "isPlayed": false,
       "age": 9,
       "bggReference": 294233,
-      "size": "xs"
+      "size": "xs",
+      "id": "9e62923e-a14f-4767-aa84-7c24922a7ff4"
     },
     {
       "name": "In a grove",
@@ -6437,7 +6685,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 102181,
-      "size": "xs"
+      "size": "xs",
+      "id": "478e00b4-009b-468c-a1ed-f8d6f719669a"
     },
     {
       "name": "Nine Tiles Panic",
@@ -6461,7 +6710,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 279869,
-      "size": "xs"
+      "size": "xs",
+      "id": "325031b5-1c3a-483d-b5ed-33797f452092"
     },
     {
       "name": "Maskmen",
@@ -6485,7 +6735,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 159581,
-      "size": "xs"
+      "size": "xs",
+      "id": "75b5a2ea-4922-4edd-b860-10aea1698d4b"
     },
     {
       "name": "Moving wild",
@@ -6512,7 +6763,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 423270,
-      "size": "xs"
+      "size": "xs",
+      "id": "1e3fb612-ef08-43fc-af7e-f8fd3fe5cfa1"
     },
     {
       "name": "Biss 20",
@@ -6535,7 +6787,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 318195,
-      "size": "xs"
+      "size": "xs",
+      "id": "493564b9-4708-469e-97f6-0655986d9c11"
     },
     {
       "name": "Faraway",
@@ -6566,7 +6819,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 385761,
-      "size": "s"
+      "size": "s",
+      "id": "6da4111a-7666-4c7b-bd92-c65c57ec2778"
     },
     {
       "name": "Dumb ways to die",
@@ -6593,7 +6847,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 392173,
-      "size": "m"
+      "size": "m",
+      "id": "10423269-1bef-4dea-96d0-ef0f95201052"
     },
     {
       "name": "Moon adventure",
@@ -6620,7 +6875,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 330403,
-      "size": "xs"
+      "size": "xs",
+      "id": "77ae35be-0a23-4b66-a293-2edd8b74f8e5"
     },
     {
       "name": "Belratti",
@@ -6644,7 +6900,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 259374,
-      "size": "s"
+      "size": "s",
+      "id": "5ffddede-2b17-4ad9-92f8-73903180b118"
     },
     {
       "name": "Android: Infiltration",
@@ -6673,7 +6930,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 118063,
-      "size": "m"
+      "size": "m",
+      "id": "6aa08daf-f546-4c2d-825c-05043f06bdd5"
     },
     {
       "name": "Android: Mainframe",
@@ -6698,7 +6956,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 193557,
-      "size": "m"
+      "size": "m",
+      "id": "076854ea-2c86-4671-aac0-aea94332839c"
     },
     {
       "name": "La Leyenda de los Cinco Anillos: El Juego de Cartas",
@@ -6726,7 +6985,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 184151,
-      "size": "m"
+      "size": "m",
+      "id": "1ef9c6e0-5844-4e1a-bc50-a8ea9979f864"
     },
     {
       "name": "Space Gate Odyssey",
@@ -6753,7 +7013,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 266179,
-      "size": "l"
+      "size": "l",
+      "id": "c0e65350-01d0-4a94-a021-0ca134f002dc"
     },
     {
       "name": "Misty",
@@ -6776,7 +7037,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 270443,
-      "size": "xs"
+      "size": "xs",
+      "id": "1f0a86f4-da74-4b4f-963a-464f6fba3f22"
     },
     {
       "name": "¡Aventureros al Tren! Cambio de Agujas",
@@ -6798,7 +7060,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 0,
-      "size": "m"
+      "size": "m",
+      "id": "2188972d-1a46-4c5c-a941-bc739784800a"
     },
     {
       "name": "¡Aventureros al Tren! Londres",
@@ -6823,7 +7086,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 276894,
-      "size": "m"
+      "size": "m",
+      "id": "e148fa1b-4bb3-44c5-8824-f7c93224b599"
     },
     {
       "name": "Art Society",
@@ -6853,7 +7117,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 395375,
-      "size": "l"
+      "size": "l",
+      "id": "7e361ef2-7379-4e86-9aea-0a366b6d8e51"
     },
     {
       "name": "Kartel",
@@ -6877,7 +7142,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 244584,
-      "size": "m"
+      "size": "m",
+      "id": "c05db412-66a6-48ff-89d1-3cc1ac8698f5"
     },
     {
       "name": "Alice ha Desaparecido",
@@ -6903,7 +7169,8 @@
       "isPlayed": false,
       "age": 0,
       "bggReference": 311654,
-      "size": "s"
+      "size": "s",
+      "id": "539bfc9f-2b86-48ae-b3ee-036b49928863"
     },
     {
       "name": "Durian",
@@ -6930,7 +7197,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 307963,
-      "size": "xs"
+      "size": "xs",
+      "id": "0b43970e-8b7b-47a9-befd-54ae5c6f872f"
     },
     {
       "name": "Something is wrong here",
@@ -6947,7 +7215,8 @@
       ],
       "language": "es",
       "players": [
-        6, 7
+        6,
+        7
       ],
       "time": 240,
       "complexity": 0,
@@ -6956,7 +7225,8 @@
       "isPlayed": false,
       "age": 0,
       "bggReference": 277462,
-      "size": "xs"
+      "size": "xs",
+      "id": "c46e8004-abdf-406f-ae21-c18ca9ca4752"
     },
     {
       "name": "Ramen Fury",
@@ -6980,7 +7250,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 265524,
-      "size": "s"
+      "size": "s",
+      "id": "67785e6f-4751-48f2-b388-43fd20add3e0"
     },
     {
       "name": "Raid & Trade",
@@ -7010,7 +7281,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 159003,
-      "size": "l"
+      "size": "l",
+      "id": "e471e1b2-ac17-4cbd-9778-b3a2aa0aec11"
     },
     {
       "name": "Air Mail",
@@ -7037,7 +7309,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 359234,
-      "size": "l"
+      "size": "l",
+      "id": "e3baeef7-0ca9-444c-a3ab-1033b183809d"
     },
     {
       "name": "Airship city",
@@ -7062,7 +7335,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 256442,
-      "size": "l"
+      "size": "l",
+      "id": "d7e5b166-3dc5-4390-aaf1-78d83a6a17ed"
     },
     {
       "name": "Escape Tales: Sin memoria",
@@ -7087,7 +7361,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 282291,
-      "size": "m"
+      "size": "m",
+      "id": "f09fd7b4-9d3f-4689-8516-ff74fe5ed3fa"
     },
     {
       "name": "Rafter five",
@@ -7112,7 +7387,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 405538,
-      "size": "xs"
+      "size": "xs",
+      "id": "46937c11-133f-4ed1-bdd2-9494ee39d58b"
     },
     {
       "name": "Naufrago",
@@ -7140,7 +7416,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 401493,
-      "size": "xs"
+      "size": "xs",
+      "id": "639c0567-24cf-4c34-ab3f-533062974f45"
     },
     {
       "name": "Chawai",
@@ -7164,7 +7441,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 226454,
-      "size": "m"
+      "size": "m",
+      "id": "167ef61a-f94c-40de-b1e6-be6fa18cd40f"
     },
     {
       "name": "Deductio",
@@ -7188,7 +7466,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 397227,
-      "size": "s"
+      "size": "s",
+      "id": "3e087408-f39e-4e71-9476-80ec5f1766c0"
     },
     {
       "name": "Escape Quest 3: Sola en Salem",
@@ -7214,7 +7493,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 348443,
-      "size": "m"
+      "size": "m",
+      "id": "3dcc745b-af50-420e-9858-a93188206adf"
     },
     {
       "name": "Profiler: desaparición en el Caribe",
@@ -7240,7 +7520,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 422753,
-      "size": "m"
+      "size": "m",
+      "id": "737c6bf9-9b83-4e03-95ca-621f9ee1f3e4"
     },
     {
       "name": "Smart10",
@@ -7263,7 +7544,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 241590,
-      "size": "s"
+      "size": "s",
+      "id": "0aad3256-325c-4d8c-a236-ac7d8fa1efd5"
     },
     {
       "name": "Key Enigma: The butterfly curse",
@@ -7288,7 +7570,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 332495,
-      "size": "s"
+      "size": "s",
+      "id": "5ad06489-d53c-4762-9027-39b06e44fe68"
     },
     {
       "name": "Polilla tramposa",
@@ -7311,7 +7594,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 105593,
-      "size": "s"
+      "size": "s",
+      "id": "4d8cc271-711a-4053-9616-45ec6f07e5c3"
     },
     {
       "name": "Cockroach Poker",
@@ -7337,7 +7621,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 11971,
-      "size": "s"
+      "size": "s",
+      "id": "6bad3a09-06fd-4bc7-96ab-8e0f5ed29385"
     },
     {
       "name": "¡Resistid!",
@@ -7367,7 +7652,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 352697,
-      "size": "m"
+      "size": "m",
+      "id": "208dc4f2-b697-4184-be0d-167dc42bdd92"
     },
     {
       "name": "Justice: Conan Doyle",
@@ -7394,7 +7680,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 371226,
-      "size": "s"
+      "size": "s",
+      "id": "20793682-fd53-4ce1-9ea6-7879fc8d0324"
     },
     {
       "name": "In front of the elevators",
@@ -7417,7 +7704,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 278751,
-      "size": "s"
+      "size": "s",
+      "id": "2327d59f-1c15-4902-9b1c-785e3f3eb6f9"
     },
     {
       "name": "Schummel Hummel",
@@ -7438,7 +7726,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 235944,
-      "size": "s"
+      "size": "s",
+      "id": "cbc22039-7201-474b-b1d5-a458eeb523fa"
     },
     {
       "name": "Power hungry pets",
@@ -7460,7 +7749,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 411404,
-      "size": "s"
+      "size": "s",
+      "id": "9a3f931e-c100-4d26-b809-edea97ec5272"
     },
     {
       "name": "Horrible Therapist",
@@ -7486,7 +7776,8 @@
       "isPlayed": true,
       "age": 17,
       "bggReference": 430572,
-      "size": "s"
+      "size": "s",
+      "id": "fbd00215-ca17-4ebb-b893-f2a51a6246de"
     },
     {
       "name": "Sea, Salt & Paper",
@@ -7516,7 +7807,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 367220,
-      "size": "xs"
+      "size": "xs",
+      "id": "c245a1e4-5430-434a-b4d2-f8d92001ffc3"
     },
     {
       "name": "Art robbery",
@@ -7539,7 +7831,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 341935,
-      "size": "s"
+      "size": "s",
+      "id": "e4c2810c-48c7-4eb7-904e-82acb88cc009"
     },
     {
       "name": "That's Not a Hat: Pop Culture",
@@ -7562,7 +7855,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 406663,
-      "size": "s"
+      "size": "s",
+      "id": "85a891fb-7987-4dd0-8d08-72f2b88e4edb"
     },
     {
       "name": "Fishing",
@@ -7587,7 +7881,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 419195,
-      "size": "s"
+      "size": "s",
+      "id": "168d4b7a-8ae4-44ea-9e0d-1d1fc1c224bd"
     },
     {
       "name": "Do De Li Do",
@@ -7614,7 +7909,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 206939,
-      "size": "s"
+      "size": "s",
+      "id": "670d3891-e1f5-49a5-95a6-1eab6b745310"
     },
     {
       "name": "Butter crime",
@@ -7638,7 +7934,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 429374,
-      "size": "s"
+      "size": "s",
+      "id": "d1d6168c-d944-4036-9ad5-93e601a1138a"
     },
     {
       "name": "Potato pirates (2nd edition)",
@@ -7665,7 +7962,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 234465,
-      "size": "m"
+      "size": "m",
+      "id": "78c4f8a9-1e44-4767-a610-625074152e44"
     },
     {
       "name": "Bandida",
@@ -7690,7 +7988,8 @@
       "isPlayed": false,
       "age": 6,
       "bggReference": 299571,
-      "size": "xs"
+      "size": "xs",
+      "id": "30686e15-5e28-4dce-af0c-fc99f370a189"
     },
     {
       "name": "Arkham Horror: Lovecraft Letter",
@@ -7716,7 +8015,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 424784,
-      "size": "s"
+      "size": "s",
+      "id": "2ccf98c8-277b-4143-9b85-3083c5d678bc"
     },
     {
       "name": "Sky team: Turbulence",
@@ -7742,7 +8042,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 423177,
-      "size": "s"
+      "size": "s",
+      "id": "373dac90-a15a-442b-a310-4789ac2c7ad4"
     },
     {
       "name": "Compile: Main 1",
@@ -7770,7 +8071,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 406652,
-      "size": "s"
+      "size": "s",
+      "id": "646361ee-4717-4261-84c8-f0da1d87bb69"
     },
     {
       "name": "Compile: Aux 1",
@@ -7798,7 +8100,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 417813,
-      "size": "xs"
+      "size": "xs",
+      "id": "af9997bc-ed5c-41c9-a458-e57c42aacd9b"
     },
     {
       "name": "Poetry slam",
@@ -7822,7 +8125,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 247576,
-      "size": "m"
+      "size": "m",
+      "id": "c9886c88-9466-4cc9-9995-babd12f136ed"
     },
     {
       "name": "District Noir",
@@ -7848,7 +8152,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 216497,
-      "size": "s"
+      "size": "s",
+      "id": "7d6daf96-2696-48c6-83fb-d4edab179980"
     },
     {
       "name": "Venn",
@@ -7870,7 +8175,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 360175,
-      "size": "m"
+      "size": "m",
+      "id": "abe3fab2-e639-472b-817e-dd2619d930e4"
     },
     {
       "name": "Grab the mic",
@@ -7892,7 +8198,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 421934,
-      "size": "s"
+      "size": "s",
+      "id": "a655b961-5cdd-4919-b703-52ecc037f610"
     },
     {
       "name": "Souvenirs from Venice",
@@ -7914,7 +8221,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 427865,
-      "size": "xs"
+      "size": "xs",
+      "id": "beb8690e-ddbe-4987-b0e8-a247088e6696"
     },
     {
       "name": "The Disappearing Sisters",
@@ -7937,7 +8245,8 @@
       "isPlayed": false,
       "age": 18,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "055c8774-cb28-4fe3-97b6-e4469603f2cf"
     },
     {
       "name": "Piazza",
@@ -7960,7 +8269,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 397228,
-      "size": "xs"
+      "size": "xs",
+      "id": "a9f75e54-8f6b-48a4-92b9-4a5d09764a45"
     },
     {
       "name": "Hues and Cues",
@@ -7986,7 +8296,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 302520,
-      "size": "l"
+      "size": "l",
+      "id": "612b5c8d-3a1b-4f78-9cb5-11fb51d43da6"
     },
     {
       "name": "Escape from the Moon",
@@ -8007,7 +8318,8 @@
       "isPlayed": true,
       "age": 9,
       "bggReference": 413998,
-      "size": "xs"
+      "size": "xs",
+      "id": "7cbf9ce5-5672-4596-8a97-20d94f1cbf6f"
     },
     {
       "name": "Rear window",
@@ -8033,7 +8345,8 @@
       "isPlayed": false,
       "age": 13,
       "bggReference": 358816,
-      "size": "m"
+      "size": "m",
+      "id": "e4567794-e417-4578-ad01-9a2d2d37424c"
     },
     {
       "name": "Pistas cruzadas",
@@ -8061,7 +8374,8 @@
       "isPlayed": true,
       "age": 7,
       "bggReference": 300753,
-      "size": "m"
+      "size": "m",
+      "id": "b348237b-5533-4f2b-a295-3bd15c78a9cb"
     },
     {
       "name": "Cat crimes",
@@ -8083,7 +8397,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 0,
-      "size": "s"
+      "size": "s",
+      "id": "c0497760-7f81-4c26-9d5d-c0e434b76916"
     },
     {
       "name": "Cat horror festival",
@@ -8107,7 +8422,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 380610,
-      "size": "s"
+      "size": "s",
+      "id": "2055fd32-59fc-4525-bdd9-3fcc1a6fe57b"
     },
     {
       "name": "Similo: Fantastic beasts",
@@ -8137,7 +8453,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 268620,
-      "size": "xs"
+      "size": "xs",
+      "id": "1230eb2e-05d5-4377-a002-47ea454139f8"
     },
     {
       "name": "Rising for the Throne",
@@ -8163,7 +8480,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 255020,
-      "size": "s"
+      "size": "s",
+      "id": "a902843e-469d-4d51-85b6-240afa1b25dd"
     },
     {
       "name": "Decktective: Rosas de sangre",
@@ -8192,7 +8510,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 286827,
-      "size": "s"
+      "size": "s",
+      "id": "97d0eaab-d0c9-4374-b59b-3a9717e31335"
     },
     {
       "name": "Decktective: la mirada del fantasma",
@@ -8221,7 +8540,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 298701,
-      "size": "s"
+      "size": "s",
+      "id": "8be1dd0a-8676-41eb-9ae1-ddb8b94097bd"
     },
     {
       "name": "Photograph",
@@ -8246,7 +8566,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 215471,
-      "size": "s"
+      "size": "s",
+      "id": "0e745aa5-348e-4361-ac48-6451d612612b"
     },
     {
       "name": "Dulces Sueños",
@@ -8274,7 +8595,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 324242,
-      "size": "m"
+      "size": "m",
+      "id": "bc941213-6317-4e6c-bb3a-daff92cbbbf5"
     },
     {
       "name": "Stonehenge",
@@ -8299,7 +8621,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 20436,
-      "size": "l"
+      "size": "l",
+      "id": "3859f98f-0c6d-4c31-959f-8b16d2d325b2"
     },
     {
       "name": "Pocket Invaders",
@@ -8323,7 +8646,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 181120,
-      "size": "xs"
+      "size": "xs",
+      "id": "eede452c-8c24-48c0-bed4-1c1b99ed2592"
     },
     {
       "name": "Pocket Invaders: nuevos desafíos",
@@ -8348,7 +8672,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 269256,
-      "size": "xs"
+      "size": "xs",
+      "id": "cadd2345-2702-449b-9fae-c23c54a204f5"
     },
     {
       "name": "Smart10: Viajes",
@@ -8371,7 +8696,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 340974,
-      "size": "s"
+      "size": "s",
+      "id": "4df7bfc7-0c85-447e-97f7-23402cb8b9a1"
     },
     {
       "name": "Smart10: Entretenimiento",
@@ -8394,7 +8720,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 357567,
-      "size": "s"
+      "size": "s",
+      "id": "f78f9dda-b7e2-401a-972e-503cb68ee7ba"
     },
     {
       "name": "Smart10: Música",
@@ -8417,7 +8744,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 357110,
-      "size": "s"
+      "size": "s",
+      "id": "e82bebfc-fba1-447d-89f8-82e21382c936"
     },
     {
       "name": "Kryptex",
@@ -8440,7 +8768,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 419113,
-      "size": "s"
+      "size": "s",
+      "id": "15a715fa-ba4e-4465-be96-149c5c032b65"
     },
     {
       "name": "Just One",
@@ -8466,7 +8795,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 254640,
-      "size": "m"
+      "size": "m",
+      "id": "bb6c7206-d05f-42da-9b20-88849d1cee4c"
     },
     {
       "name": "Pana Po'o",
@@ -8491,7 +8821,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 352508,
-      "size": "m"
+      "size": "m",
+      "id": "a5aa204b-9ebb-4ddc-b64f-1948b4fc78a1"
     },
     {
       "name": "Backstories: Sola bajo el hielo",
@@ -8519,7 +8850,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 415921,
-      "size": "s"
+      "size": "s",
+      "id": "0f593e4c-a7ab-42d3-81e3-013789ab7819"
     },
     {
       "name": "Batallas Napoleónicas en la Península",
@@ -8546,7 +8878,8 @@
       "isPlayed": true,
       "age": 12,
       "bggReference": 389135,
-      "size": "s"
+      "size": "s",
+      "id": "4fb5896f-050d-495b-9e6d-56d503c3b8bf"
     },
     {
       "name": "Perspectives (azul)",
@@ -8574,7 +8907,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 427087,
-      "size": "m"
+      "size": "m",
+      "id": "8247e151-36b2-4c9a-83b5-512de105dc55"
     },
     {
       "name": "Mysterium Park",
@@ -8602,7 +8936,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 301767,
-      "size": "s"
+      "size": "s",
+      "id": "866fa809-38da-4f46-9b21-fff67f589533"
     },
     {
       "name": "Loops",
@@ -8623,7 +8958,8 @@
       "isPlayed": true,
       "age": 10,
       "bggReference": 454167,
-      "size": "xs"
+      "size": "xs",
+      "id": "c63b4e05-21b5-4930-bf4e-c362864dba36"
     },
     {
       "name": "Zoom in Barcelona",
@@ -8649,7 +8985,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 280655,
-      "size": "m"
+      "size": "m",
+      "id": "05be5e19-f76d-42e9-b103-7e7b9ed959f6"
     },
     {
       "name": "Crash Octopus",
@@ -8677,7 +9014,8 @@
       "isPlayed": false,
       "age": 7,
       "bggReference": 319579,
-      "size": "m"
+      "size": "m",
+      "id": "0fef54f4-9d3d-4e85-9609-e235f42404e2"
     },
     {
       "name": "Ladrillazo",
@@ -8704,7 +9042,8 @@
       "isPlayed": true,
       "age": 18,
       "bggReference": 242879,
-      "size": "m"
+      "size": "m",
+      "id": "9e85a065-5ad8-4a13-90f9-78ea7532ccc4"
     },
     {
       "name": "Cereal Killer",
@@ -8730,7 +9069,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 449893,
-      "size": "s"
+      "size": "s",
+      "id": "d09d9314-661e-4b02-a20a-5535200a3692"
     },
     {
       "name": "Criaturas de serie B",
@@ -8758,7 +9098,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 214396,
-      "size": "m"
+      "size": "m",
+      "id": "4de40e31-e9b8-487f-9518-11142f31c0bb"
     },
     {
       "name": "Texas Hold it",
@@ -8783,7 +9124,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 429963,
-      "size": "xs"
+      "size": "xs",
+      "id": "5469c8a6-7dc6-45ff-b902-cc5336e5e383"
     },
     {
       "name": "Smart10: Videojuegos",
@@ -8807,7 +9149,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 458937,
-      "size": "s"
+      "size": "s",
+      "id": "b3199c7c-2670-47fb-a33b-cb41b55869dc"
     },
     {
       "name": "Imperfect Job",
@@ -8831,7 +9174,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 392084,
-      "size": "s"
+      "size": "s",
+      "id": "494ed625-01c8-4b21-988a-db42ff16cf1a"
     },
     {
       "name": "Hitster: Temazos",
@@ -8854,7 +9198,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 397736,
-      "size": "m"
+      "size": "m",
+      "id": "5957481c-e594-4689-bec5-986ac79f6ad5"
     },
     {
       "name": "Hitster: Rock",
@@ -8878,7 +9223,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 450175,
-      "size": "m"
+      "size": "m",
+      "id": "734fca74-d449-4434-bae4-ddd4372f3f03"
     },
     {
       "name": "Terraria: The board game",
@@ -8913,7 +9259,8 @@
       "isPlayed": false,
       "age": 0,
       "bggReference": 391286,
-      "size": "xl"
+      "size": "xl",
+      "id": "aff2d0bd-1791-4895-925a-2c1e05ef37a6"
     },
     {
       "name": "Unsolved Case Files: Wallet Case – Tara Noble",
@@ -8938,7 +9285,8 @@
       "isPlayed": true,
       "age": 13,
       "bggReference": 443655,
-      "size": "s"
+      "size": "s",
+      "id": "7c62e00f-8af1-4e5d-b156-599a879b576a"
     },
     {
       "name": "Unsolved Case Files: Max Cahill",
@@ -8963,7 +9311,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 8480275,
-      "size": "s"
+      "size": "s",
+      "id": "ecfaf8c1-0f03-4fa9-832a-5c193d537e69"
     },
     {
       "name": "Unsolved Case Files: Mini Case – Luna Knight",
@@ -8988,7 +9337,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 430746,
-      "size": "s"
+      "size": "s",
+      "id": "5ebe8a03-9636-478a-8e03-011d68903ae0"
     },
     {
       "name": "Murder of a Millionaire",
@@ -9012,7 +9362,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 356962,
-      "size": "s"
+      "size": "s",
+      "id": "cb8dfc06-fea1-4797-b69a-c6620b7a550e"
     },
     {
       "name": "Murder at The Movie Theater",
@@ -9034,7 +9385,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 373127,
-      "size": "s"
+      "size": "s",
+      "id": "a9aad8f8-7f90-4b65-9bcd-5458dcc5a500"
     },
     {
       "name": "Sleddy Lost Tapes",
@@ -9059,7 +9411,8 @@
       "isPlayed": true,
       "age": 14,
       "bggReference": 9483464,
-      "size": "m"
+      "size": "m",
+      "id": "8b9a8ee1-d50b-4737-bb57-34518d2f2a1c"
     },
     {
       "name": "Sleddy The Last Episode",
@@ -9082,7 +9435,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 467312,
-      "size": "xs"
+      "size": "xs",
+      "id": "2b71f455-bcae-4280-836f-c1254e8e1142"
     },
     {
       "name": "Crime unfolds",
@@ -9105,7 +9459,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 386186,
-      "size": "m"
+      "size": "m",
+      "id": "b0e54db7-6805-45ae-ab3d-fdd481e68a9e"
     },
     {
       "name": "Días de Radio",
@@ -9132,7 +9487,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 139042,
-      "size": "m"
+      "size": "m",
+      "id": "6ee591bb-c9b7-4a08-9516-6ba752f0d9aa"
     },
     {
       "name": "Metal Mania. Vol. 2",
@@ -9156,7 +9512,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 218236,
-      "size": "m"
+      "size": "m",
+      "id": "02db2f96-9149-4eba-b2c9-84bc9490fd29"
     },
     {
       "name": "Infranqueable",
@@ -9181,7 +9538,8 @@
       "isPlayed": true,
       "age": 8,
       "bggReference": 331328,
-      "size": "xs"
+      "size": "xs",
+      "id": "e7dce4f0-a863-4ede-bf33-59709bbaa23c"
     },
     {
       "name": "Films",
@@ -9206,7 +9564,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 353548,
-      "size": "xs"
+      "size": "xs",
+      "id": "7e12b317-4e5a-4f4b-9785-076bec95f0ff"
     },
     {
       "name": "Distant Suns",
@@ -9230,7 +9589,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 354425,
-      "size": "m"
+      "size": "m",
+      "id": "3a80f837-eab5-4423-9ad1-15513807b276"
     },
     {
       "name": "La Caza",
@@ -9258,7 +9618,8 @@
       "isPlayed": false,
       "age": 14,
       "bggReference": 376223,
-      "size": "m"
+      "size": "m",
+      "id": "05cbcbd7-b724-4513-ab2f-68522729750d"
     },
     {
       "name": "Fairy Ring",
@@ -9282,7 +9643,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 419074,
-      "size": "m"
+      "size": "m",
+      "id": "884f52fd-fdb5-4e5c-be97-9482e9145b29"
     },
     {
       "name": "Vienna Connection",
@@ -9312,7 +9674,8 @@
       "isPlayed": true,
       "age": 16,
       "bggReference": 299255,
-      "size": "l"
+      "size": "l",
+      "id": "9ae6e4d2-4bf9-4299-99a7-90e694322b11"
     },
     {
       "name": "Valle de la muerte",
@@ -9339,7 +9702,8 @@
       "isPlayed": false,
       "age": 8,
       "bggReference": 322703,
-      "size": "xs"
+      "size": "xs",
+      "id": "8b660288-3f20-4809-a532-ec67d95a1f3c"
     },
     {
       "name": "Linkto Travel",
@@ -9362,7 +9726,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 274557,
-      "size": "s"
+      "size": "s",
+      "id": "b47dbe55-846b-423d-ad13-7178cc639224"
     },
     {
       "name": "Susurros: tras el rastro del Camaleón",
@@ -9390,7 +9755,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 422120,
-      "size": "s"
+      "size": "s",
+      "id": "1effd948-afc3-46b6-8025-398612676d41"
     },
     {
       "name": "Investigación Express",
@@ -9418,7 +9784,8 @@
       "isPlayed": false,
       "age": 10,
       "bggReference": 380051,
-      "size": "s"
+      "size": "s",
+      "id": "3a777068-e2c4-4323-bdc9-1e345660b7d4"
     },
     {
       "name": "Backstories: Bodas de Esmeralda",
@@ -9446,7 +9813,8 @@
       "isPlayed": false,
       "age": 12,
       "bggReference": 425610,
-      "size": "s"
+      "size": "s",
+      "id": "37e98155-a9a2-4314-85a5-08be5f3201df"
     },
     {
       "name": "Mamá Mono Mango",
@@ -9471,7 +9839,8 @@
       "isPlayed": false,
       "age": 16,
       "bggReference": 402747,
-      "size": "m"
+      "size": "m",
+      "id": "8314392b-0c0c-4fa0-b269-7f4cede53a0e"
     }
   ]
 }
